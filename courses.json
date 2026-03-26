@@ -1,0 +1,2853 @@
+{
+ "year": "2025-2026",
+ "requirements": {
+  "regular": {
+   "coreCourses": 7,
+   "concentrationCourses": 3,
+   "quantSkills": 1,
+   "grandOral": true,
+   "hlm": true,
+   "totalECTS": 120,
+   "minValidated": 11
+  },
+  "dualDegree": {
+   "coreCourses": 5,
+   "concentrationCourses": 3,
+   "quantSkills": 1,
+   "totalECTS": 60,
+   "minValidated": 7
+  }
+ },
+ "programs": [
+  {
+   "id": "security",
+   "name": "International Security",
+   "shortName": "ISEC",
+   "color": "#c0392b",
+   "scientificAdvisor": "Camille Grand",
+   "blocks": [
+    {
+     "id": "sec-b1",
+     "name": "International Law and Security",
+     "num": "1",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Law of Armed Conflict",
+       "professor": "Etienne Gouin, Camille Peron"
+      },
+      {
+       "name": "International Criminal Justice: genealogy, developments and current issues",
+       "professor": "Sévane Garibian, Anne-Laure Chaumette"
+      },
+      {
+       "name": "Legal Metamorphosis of War",
+       "professor": "Delphine Dogot"
+      },
+      {
+       "name": "Extraterritoriality and International Sanctions",
+       "professor": "Ardavan Amir-Aslani"
+      },
+      {
+       "name": "Outer Space Law, Security & Diplomacy",
+       "professor": "Scott Millwood"
+      },
+      {
+       "name": "Ethics of War",
+       "professor": "Ariel Colonomos"
+      },
+      {
+       "name": "Génocides et violences extrêmes",
+       "professor": "Jacques Semelin",
+       "language": "fr"
+      }
+     ]
+    },
+    {
+     "id": "sec-b2a",
+     "name": "War and Crises",
+     "num": "2A",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1from2Aor2B",
+     "courses": [
+      {
+       "name": "Understanding The Use of Force in World Politics",
+       "professor": "Ronald Hatto"
+      },
+      {
+       "name": "Strategy and Foresight",
+       "professor": "Christophe Gué, Bastian Dufilhol, Nicolas Minvielle"
+      },
+      {
+       "name": "Cybersecurity: operational challenges and international policies",
+       "professor": "Matthieu Barthe, Adrien Gevaudan"
+      },
+      {
+       "name": "Climate change and security",
+       "professor": "Angélique Palle"
+      },
+      {
+       "name": "America and the World: The transformation of U.S. foreign and defence policy",
+       "professor": "Celia Belin, Giovanna De Maio"
+      },
+      {
+       "name": "Europe, Toward a Revolution in Strategic Affairs",
+       "professor": "Camille Grand"
+      }
+     ]
+    },
+    {
+     "id": "sec-b2b",
+     "name": "Peace and Security",
+     "num": "2B",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1from2Aor2B",
+     "courses": [
+      {
+       "name": "Fundamentals of International Security",
+       "professor": "Olivier Schmitt"
+      },
+      {
+       "name": "Securitization at Work: Case studies across sectors",
+       "professor": "Camilla Pagani"
+      },
+      {
+       "name": "Issues in Contemporary Conflict and Its Resolution",
+       "professor": "Ilana Bet-El"
+      },
+      {
+       "name": "European Security and Defence Policy",
+       "professor": "Antonio Missiroli"
+      },
+      {
+       "name": "Development and Peace: Thinking politically",
+       "professor": "Juana de Catheu"
+      },
+      {
+       "name": "From War to Peace- and State-Building: a gendered perspective",
+       "professor": "Judith Gardner"
+      }
+     ]
+    },
+    {
+     "id": "sec-b3",
+     "name": "Defense and Security Economics",
+     "num": "3",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Defense Economics",
+       "professor": "Edward Christie, Cind Du Bois, Caroline Buts"
+      },
+      {
+       "name": "Economics of Conflict",
+       "professor": "Mathieu Couttenier, Jean-François Maystadt"
+      },
+      {
+       "name": "The Defense Market",
+       "professor": "Renaud Bellais, Gueorgui Ianakiev"
+      },
+      {
+       "name": "Conventional Arms Markets and Trade",
+       "professor": "Fouad El Khatib, Mohammed Khallouk"
+      },
+      {
+       "name": "Theoretical and experimental approaches to bargaining and conflict",
+       "professor": "Santiago Sanchez-Pages"
+      },
+      {
+       "name": "Economie de la défense",
+       "professor": "Patrice Huiban",
+       "language": "fr"
+      }
+     ]
+    },
+    {
+     "id": "sec-b4a",
+     "name": "New Threats and Disruptive Technologies",
+     "num": "4A",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1from4Aor4B",
+     "courses": [
+      {
+       "name": "War Studies",
+       "professor": "Julien Theron"
+      },
+      {
+       "name": "The Use of Military Force",
+       "professor": "Michel Yakovleff"
+      },
+      {
+       "name": "Génocides et violences extrêmes",
+       "professor": "Jacques Semelin",
+       "language": "fr"
+      },
+      {
+       "name": "Hybrid Threats",
+       "professor": "Nicolas de Pedro, Alejandro Romero"
+      },
+      {
+       "name": "Confronting a crisis",
+       "professor": "David Chuter, Rodolphe Oberle, Guillaume Le Duc, Jérôme Spinoza"
+      },
+      {
+       "name": "The New Nuclear Order and Disorder",
+       "professor": "Camille Grand, Mélanie Rosselet"
+      },
+      {
+       "name": "Anticipating Security Risks and Threats",
+       "professor": "Eric Sangar"
+      }
+     ]
+    },
+    {
+     "id": "sec-b4b",
+     "name": "Global Security and Diplomacy",
+     "num": "4B",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1from4Aor4B",
+     "courses": [
+      {
+       "name": "Governing Security in the XXIst Century",
+       "professor": "Eric Sangar, Marjorie Vanbaelinghem"
+      },
+      {
+       "name": "From Peacekeeping to Peacebuilding",
+       "professor": "Ronald Hatto"
+      },
+      {
+       "name": "Tyrrhenia NATO Exercise",
+       "professor": "Michel Yakovleff"
+      },
+      {
+       "name": "Human Security",
+       "professor": "Shahrbanou Tadjbakhsh"
+      },
+      {
+       "name": "Gestion des crises sécuritaires en Afrique",
+       "professor": "Laurent de Saint Blaquat",
+       "language": "fr"
+      }
+     ]
+    },
+    {
+     "id": "sec-b5a",
+     "name": "War and Crises Advanced",
+     "num": "5A",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1from5Aor5B",
+     "courses": [
+      {
+       "name": "Understanding Today's Security Challenges",
+       "professor": "Emmanuel de Dinechin, Laurent Bansept"
+      },
+      {
+       "name": "Exercice Coalition à l'école de Guerre",
+       "professor": "Michel Yakovleff",
+       "language": "fr"
+      },
+      {
+       "name": "How to end a War",
+       "professor": "Michel Yakovleff"
+      },
+      {
+       "name": "Navigating the Futures: Foresight",
+       "professor": "Mélissa Levaillant, Antoine Maire"
+      }
+     ]
+    },
+    {
+     "id": "sec-b5b",
+     "name": "Peace and Development Advanced",
+     "num": "5B",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1from5Aor5B",
+     "courses": [
+      {
+       "name": "Humanitarian Diplomacy and Negotiation",
+       "professor": "Alain Lempereur, Michele Pekar"
+      },
+      {
+       "name": "Peace Mediation and Conflict Resolution",
+       "professor": "Charles Tenenbaum"
+      },
+      {
+       "name": "Disarmament and Arms Control Law",
+       "professor": "Stuart Maslen"
+      }
+     ]
+    },
+    {
+     "id": "sec-b6a",
+     "name": "New Threats Advanced",
+     "num": "6A",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1from6Aor6B",
+     "courses": [
+      {
+       "name": "War! Perceptions and Politics of Conflict Reporting",
+       "professor": "Thomas Lansner"
+      },
+      {
+       "name": "Terrorists, Kingpins and Cybercriminals",
+       "professor": "Christina Schori Liang"
+      },
+      {
+       "name": "Understanding and Responding to Violent Extremism",
+       "professor": "Shahrbanou Tadjbakhsh"
+      },
+      {
+       "name": "Victims Rights and Transitional Justice",
+       "professor": "Rana Kharouf"
+      }
+     ]
+    },
+    {
+     "id": "sec-b6b",
+     "name": "Global Security and Diplomacy Advanced",
+     "num": "6B",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1from6Aor6B",
+     "courses": [
+      {
+       "name": "WMD Counter-Proliferation",
+       "professor": "Fouad El Khatib"
+      },
+      {
+       "name": "Principles of Wartime Diplomacy",
+       "professor": "Dmytro Kuleba"
+      },
+      {
+       "name": "Critical Geopolitics",
+       "professor": "Xavier Guillaume"
+      }
+     ]
+    },
+    {
+     "id": "sec-quant",
+     "name": "Quantitative Skills",
+     "num": "QS",
+     "semester": "Both",
+     "year": 1,
+     "rule": "pick1",
+     "isQuant": true,
+     "courses": [
+      {
+       "name": "Statistical Reasoning with STATA",
+       "professor": "François Briatte"
+      },
+      {
+       "name": "Data Science with R",
+       "professor": "Kim Antunez"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "governance",
+   "name": "International Governance and Diplomacy",
+   "shortName": "MIGD",
+   "color": "#2c3e50",
+   "scientificAdvisor": "Thierry Balzacq, Sigrid Kaag",
+   "blocks": [
+    {
+     "id": "igd-b1",
+     "name": "Policy Analysis for International Governance I",
+     "num": "1",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Thinking like a policy-maker",
+       "professor": "Alvaro Artigas Pereira"
+      },
+      {
+       "name": "International Organizations and Public Policy",
+       "professor": "Alice Iannantuoni"
+      },
+      {
+       "name": "An international comparative introduction to the practice of policy making",
+       "professor": "Ignasi Guardans",
+       "lecture": true
+      },
+      {
+       "name": "Global Financial Regulation",
+       "professor": "Howard Davies"
+      },
+      {
+       "name": "Analysis of EU Foreign Policy",
+       "professor": "Tom Delreux"
+      },
+      {
+       "name": "Designing and delivering foreign policy",
+       "professor": "Benjamin Saoul"
+      },
+      {
+       "name": "Confronting Public Policy to Complexity",
+       "professor": "Alvaro Artigas Pereira"
+      }
+     ]
+    },
+    {
+     "id": "igd-b2",
+     "name": "International Law",
+     "num": "2",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Public International Law",
+       "professor": "Rosemary Ann Byrne",
+       "lecture": true
+      },
+      {
+       "name": "Le droit international à travers l'actualité juridique internationale",
+       "professor": "Emmanuelle Tourme-Jouannet",
+       "language": "fr"
+      },
+      {
+       "name": "International Trade Law & Policy and the WTO",
+       "professor": "Stefania Bernabe, Jorge Castro"
+      },
+      {
+       "name": "International Crime and Punishment",
+       "professor": "Stuart Maslen"
+      },
+      {
+       "name": "International Law and International Organizations",
+       "professor": "Stuart Maslen"
+      },
+      {
+       "name": "Outer Space Law, Security, & Diplomacy",
+       "professor": "Scott Millwood"
+      }
+     ]
+    },
+    {
+     "id": "igd-b3",
+     "name": "Fundamentals of Diplomacy",
+     "num": "3",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Navigating High-Stakes Negotiations",
+       "professor": "Sigrid Kaag"
+      },
+      {
+       "name": "The Politics of Influence – Understanding Political Communication",
+       "professor": "Silvana Koch-Mehrin"
+      },
+      {
+       "name": "Diplomatic Practices in the World",
+       "professor": "Christian Lequesne"
+      },
+      {
+       "name": "Analyse de la politique étrangère",
+       "professor": "Frédéric Ramel",
+       "language": "fr"
+      },
+      {
+       "name": "Cultural diplomacy",
+       "professor": "Pierre Buhler"
+      },
+      {
+       "name": "Grand Strategy in Diplomacy Past and Present",
+       "professor": "Bruno Stagno Ugarte",
+       "lecture": true
+      },
+      {
+       "name": "Today's Public Diplomacy",
+       "professor": "Odette Tomescu-Hatto"
+      },
+      {
+       "name": "Geoeconomics and Diplomacy",
+       "professor": "Victor Luiz Do Prado, Howard Davies, Paolo Guerrieri"
+      },
+      {
+       "name": "Introduction to Contemporary Geopolitics",
+       "professor": "Vuk Jeremic"
+      },
+      {
+       "name": "Advanced introduction to IR & Foreign Policy Analysis",
+       "professor": "Hugo Meijer"
+      },
+      {
+       "name": "Populism and the Crisis of Democracy",
+       "professor": "Yascha Mounk"
+      }
+     ]
+    },
+    {
+     "id": "igd-b4",
+     "name": "Policy Analysis for International Governance II",
+     "num": "4",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Global Governance: Overcoming Fragmentation",
+       "professor": "Olivier de Schutter"
+      },
+      {
+       "name": "Social Protection Systems in the Western World",
+       "professor": "Nathalie Morel"
+      },
+      {
+       "name": "Emerging economies & Development strategies",
+       "professor": "Alvaro Artigas Pereira"
+      },
+      {
+       "name": "Nuclear Weapons Policy in International Relations",
+       "professor": "Clara Portela"
+      },
+      {
+       "name": "Emerging Technologies in Global Security",
+       "professor": "Tobias Vestner"
+      },
+      {
+       "name": "Numérique et IA: défis politiques et gouvernance internationale",
+       "professor": "Julien Nocetti",
+       "language": "fr"
+      },
+      {
+       "name": "Enhancing Human capital",
+       "professor": "Fabrice Henard"
+      },
+      {
+       "name": "Health Systems Strengthening and Global Health",
+       "professor": "Guillaume Dedet"
+      },
+      {
+       "name": "International Environmental Governance",
+       "professor": "Oliver Brown"
+      },
+      {
+       "name": "Geopolitics and Global Governance of Sustainable Development",
+       "professor": "Duccio Tenti, Erik Burckhardt"
+      }
+     ]
+    },
+    {
+     "id": "igd-b5",
+     "name": "Economics and Governance",
+     "num": "5",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Global Economics Governance",
+       "professor": "Jérôme Sgard",
+       "lecture": true
+      },
+      {
+       "name": "Economics and Globalization",
+       "professor": "Giorgio Barba Navaretti",
+       "lecture": true
+      },
+      {
+       "name": "International Political Economy",
+       "professor": "Jean-Pierre Landau"
+      },
+      {
+       "name": "International Trade: Theory, Implications and Policy",
+       "professor": "Michael Blanga-Gubbay"
+      },
+      {
+       "name": "Political Economy of Development and Foreign Aid",
+       "professor": "Alice Iannantuoni"
+      },
+      {
+       "name": "International Economics in New Times",
+       "professor": "Miroslav Beblavy"
+      }
+     ]
+    },
+    {
+     "id": "igd-b6",
+     "name": "Applied Diplomacy (Concentration)",
+     "num": "6",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Cultural Diplomacy Beyond the National interest",
+       "professor": "Francesco Bandarin"
+      },
+      {
+       "name": "The Weaponization of Soft Power",
+       "professor": "Pierre Buhler"
+      },
+      {
+       "name": "Art et relations internationales",
+       "professor": "Frédéric Ramel, Grégory Bonnefont",
+       "language": "fr"
+      },
+      {
+       "name": "Science and Tech Diplomacy",
+       "professor": "Stéphanie Balme"
+      },
+      {
+       "name": "Diplomacy and Global Economy",
+       "professor": "Paolo Guerrieri"
+      },
+      {
+       "name": "The Politics of Global Food Security",
+       "professor": "Christopher Hegadorn"
+      },
+      {
+       "name": "Diplomatic engineering and political advising",
+       "professor": "Jacques Audibert"
+      },
+      {
+       "name": "Strategy in Governmental Diplomacy",
+       "professor": "Bruno Stagno Ugarte"
+      },
+      {
+       "name": "Securing Resources for Multilateral Organizations",
+       "professor": "Golda El Khoury"
+      },
+      {
+       "name": "International sanctions in a Shifting Geopolitical Order",
+       "professor": "Clara Portela"
+      },
+      {
+       "name": "Art of Peace: Mediation & Negotiation",
+       "professor": "Arthur Boutellis, Anne Savey"
+      },
+      {
+       "name": "Peace Mediation & Conflict Resolution",
+       "professor": "Charles Tenenbaum"
+      }
+     ]
+    },
+    {
+     "id": "igd-b7",
+     "name": "Policy Analysis III",
+     "num": "7",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Evaluation of Public Policies",
+       "professor": "Clément Lacouette-Fougere"
+      },
+      {
+       "name": "AI and the public interest: Ethics, regulation and society",
+       "professor": "Silvana Koch-Mehrin"
+      },
+      {
+       "name": "Regional Governance in East Asia and the Asia-Pacific",
+       "professor": "Gordon Friedrichs"
+      },
+      {
+       "name": "Comparative Education Policy",
+       "professor": "Beatriz Pont"
+      },
+      {
+       "name": "The role of central banks",
+       "professor": "Howard Davies"
+      },
+      {
+       "name": "Equality, discrimination, Affirmative Action",
+       "professor": "Daniel Sabbagh"
+      },
+      {
+       "name": "Development Cooperation in a Transforming World",
+       "professor": "Frederik Matthys"
+      },
+      {
+       "name": "The EU in a Fractured World",
+       "professor": "Gustavo Martin Prada"
+      }
+     ]
+    },
+    {
+     "id": "igd-b8",
+     "name": "Strategy and Management",
+     "num": "8",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Understanding and Combatting Corruption",
+       "professor": "Sean Hagan"
+      },
+      {
+       "name": "Human Centered Governance in Practice",
+       "professor": "Disa Jironet"
+      },
+      {
+       "name": "Crisis Management",
+       "professor": "Aurélien Lambert, Julia d'Astorg"
+      },
+      {
+       "name": "Governance, Integrity and Risk Management",
+       "professor": "Jeremie Kreitz"
+      },
+      {
+       "name": "Managing International Negotiations",
+       "professor": "Jack Williams"
+      },
+      {
+       "name": "Management & Leadership in Development/Humanitarian Settings",
+       "professor": "Geneviève Begkoyian"
+      },
+      {
+       "name": "Crafting the gameplan: Strategic Planning",
+       "professor": "Oliver Brown"
+      },
+      {
+       "name": "From compliance to impact: Transforming CSR",
+       "professor": "Maureen Ravily, Iris Levy"
+      }
+     ]
+    },
+    {
+     "id": "igd-b9",
+     "name": "Diplomacy and Foreign Policy",
+     "num": "9",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Managing Diplomatic Crises",
+       "professor": "Stéphane Romatet"
+      },
+      {
+       "name": "Principles of Wartime Diplomacy",
+       "professor": "Dmytro Kuleba"
+      },
+      {
+       "name": "The EU as a Defence Actor",
+       "professor": "João Cravinho"
+      },
+      {
+       "name": "European Diplomacy in Practice",
+       "professor": "Nicu Popescu"
+      },
+      {
+       "name": "EU Foreign Policy and Geopolitical Competition",
+       "professor": "Luigi Lonardo"
+      },
+      {
+       "name": "US Diplomacy and Foreign Policy since WWII",
+       "professor": "Jorge Castañeda"
+      },
+      {
+       "name": "Foreign Policy in Latin America",
+       "professor": "Guillaume Long"
+      },
+      {
+       "name": "The Role of the EU in the Asia-Pacific",
+       "professor": "Gunnar Wiegand"
+      },
+      {
+       "name": "China's Diplomacy & the Global South",
+       "professor": "Alvaro Mendez"
+      },
+      {
+       "name": "Foreign Policies in the Middle East",
+       "professor": "Mohamed-Ali Adraoui"
+      }
+     ]
+    },
+    {
+     "id": "gov-quant",
+     "name": "Quantitative Skills",
+     "num": "QS",
+     "semester": "Both",
+     "year": 1,
+     "rule": "pick1",
+     "isQuant": true,
+     "courses": [
+      {
+       "name": "Statistical Reasoning with STATA",
+       "professor": "François Briatte"
+      },
+      {
+       "name": "Data Science with R",
+       "professor": "Kim Antunez"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "economic",
+   "name": "International Economic Policy",
+   "shortName": "MIEP",
+   "color": "#27ae60",
+   "scientificAdvisor": "Thierry Mayer",
+   "blocks": [
+    {
+     "id": "iep-b1",
+     "name": "International Trade",
+     "num": "1",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "International Trade",
+       "professor": "Thierry Mayer"
+      }
+     ]
+    },
+    {
+     "id": "iep-b2",
+     "name": "International Finance",
+     "num": "2",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "The New Order in Global Economy and Finance",
+       "professor": "Carlo Monticelli"
+      },
+      {
+       "name": "Geoeconomics and Diplomacy",
+       "professor": "Victor Luiz Do Prado"
+      },
+      {
+       "name": "Trade Policy",
+       "professor": "Antoine Bouet"
+      }
+     ]
+    },
+    {
+     "id": "iep-b3",
+     "name": "International Macroeconomics",
+     "num": "3",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "International Macroeconomics",
+       "professor": "Thomas Alexis Grjebine"
+      }
+     ]
+    },
+    {
+     "id": "iep-b4",
+     "name": "Sustainable Economy",
+     "num": "4",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Climate Change Economics",
+       "professor": "Fréderic Reynes"
+      },
+      {
+       "name": "Global Economic Inequalities and Equitable Growth",
+       "professor": "Laurent Simula"
+      },
+      {
+       "name": "Topics in International Macroeconomics and Finance",
+       "professor": "Julia Schmidt"
+      }
+     ]
+    },
+    {
+     "id": "iep-b5",
+     "name": "International Finance and Trade",
+     "num": "5",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Managing Sovereign Debt",
+       "professor": "Paola Subacchi, Jean-Pierre Landau"
+      },
+      {
+       "name": "The role of central banks",
+       "professor": "Howard Davies"
+      }
+     ]
+    },
+    {
+     "id": "iep-b6",
+     "name": "Sustainable Economics and Macroeconomics",
+     "num": "6",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Introduction to Green Finance",
+       "professor": "Jean-Stéphane Mesonnier"
+      },
+      {
+       "name": "The Future of Money",
+       "professor": "Jean-Pierre Landau, Marnix Armand"
+      }
+     ]
+    },
+    {
+     "id": "eco-quant",
+     "name": "Quantitative Skills",
+     "num": "QS",
+     "semester": "Both",
+     "year": 1,
+     "rule": "pick1",
+     "isQuant": true,
+     "courses": [
+      {
+       "name": "Statistical Reasoning with STATA",
+       "professor": "François Briatte"
+      },
+      {
+       "name": "Data Science with R",
+       "professor": "Kim Antunez"
+      },
+      {
+       "name": "Applied Econometrics with Stata - Beginners",
+       "professor": "Andrea Pop-Catalisan, Dilek Sevinc"
+      },
+      {
+       "name": "Applied Econometrics with Stata - Advanced",
+       "professor": "Aviman Satpathy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "development",
+   "name": "International Development",
+   "shortName": "MIDV",
+   "color": "#e67e22",
+   "scientificAdvisor": "Justine Knebelmann",
+   "blocks": [
+    {
+     "id": "dev-b1",
+     "name": "Economics of International Development",
+     "num": "1",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Development Economics",
+       "professor": "Vera Chiodi, Guillaume Sarrat de Tramezaigues"
+      },
+      {
+       "name": "Economics of Development",
+       "professor": "Jérôme Sgard"
+      },
+      {
+       "name": "Identity, Norms and Development: an Economic Perspective",
+       "professor": "Véronique Gille"
+      }
+     ]
+    },
+    {
+     "id": "dev-b2",
+     "name": "Policies and Institutions of Development",
+     "num": "2",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Development Cooperation within International Relations",
+       "professor": "Stefano Manservisi"
+      },
+      {
+       "name": "Development for Peace: Thinking Politically",
+       "professor": "Juana de Catheu, Romain Galgani"
+      },
+      {
+       "name": "Gender and Development in Theory and Practice",
+       "professor": "Maxime Forest"
+      },
+      {
+       "name": "State Institutions and Socio-economic Development",
+       "professor": "Diane Zovighian, Gaël Raballand"
+      },
+      {
+       "name": "New Trends in Development Cooperation",
+       "professor": "Alice Iannantuoni"
+      },
+      {
+       "name": "Fundamentals of Global Health Policy",
+       "professor": "Louis Pizarro"
+      }
+     ]
+    },
+    {
+     "id": "dev-b3",
+     "name": "Development Finance",
+     "num": "3",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Fiscal and Social Policies in Developing Countries",
+       "professor": "Justine Knebelmann"
+      },
+      {
+       "name": "Sustainable Finance",
+       "professor": "Concepcion Aisa"
+      },
+      {
+       "name": "Financing Development",
+       "professor": "Ivan Zelenco"
+      }
+     ]
+    },
+    {
+     "id": "dev-b4",
+     "name": "Development Management & Evaluation",
+     "num": "4",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Approaches to Project Management and Inclusive Development",
+       "professor": "Saskia Ravesloot, Rachel Brock"
+      },
+      {
+       "name": "Rethinking Partnerships for Greater Development Impact",
+       "professor": "Sophie Le Mouel Picone"
+      },
+      {
+       "name": "Evaluating Development - The Fundamentals",
+       "professor": "Helene Juillard"
+      },
+      {
+       "name": "Evaluating Human Capital Policies",
+       "professor": "Quentin Daviot"
+      },
+      {
+       "name": "Impact Evaluation",
+       "professor": "Thomas Escande"
+      }
+     ]
+    },
+    {
+     "id": "dev-b5",
+     "name": "Applied Economics and Finance",
+     "num": "5",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "International Trade and Sustainable Development",
+       "professor": "Olivier Cattaneo"
+      },
+      {
+       "name": "Financing Sustainable Development in the Global South",
+       "professor": "Elise Dufief, Ben Katoka"
+      },
+      {
+       "name": "Country Development Strategies",
+       "professor": "William Mako"
+      },
+      {
+       "name": "Advanced Policy Evaluation",
+       "professor": "Jack Willis"
+      },
+      {
+       "name": "The International Political Economy of Offshore Financial Centers",
+       "professor": "Ricardo Soares de Oliveira"
+      }
+     ]
+    },
+    {
+     "id": "dev-b6",
+     "name": "Advanced Topics of Development",
+     "num": "6",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Corruption and Anticorruption",
+       "professor": "Elsa Foucraut, Diane Zovighian"
+      },
+      {
+       "name": "Global Poverty",
+       "professor": "Olivier de Schutter"
+      },
+      {
+       "name": "Access to Energy in Developing Countries",
+       "professor": "Philippe Copinschi, Alexandre Galicier"
+      },
+      {
+       "name": "Development Banking and Official Development Agencies",
+       "professor": "Alvaro Artigas"
+      },
+      {
+       "name": "Unpacking Philanthropy for Development",
+       "professor": "Priscilla Boiardi, Bathylle Missika"
+      }
+     ]
+    },
+    {
+     "id": "dev-quant",
+     "name": "Quantitative Skills",
+     "num": "QS",
+     "semester": "Both",
+     "year": 1,
+     "rule": "pick1",
+     "isQuant": true,
+     "courses": [
+      {
+       "name": "Statistical Reasoning with STATA",
+       "professor": "François Briatte"
+      },
+      {
+       "name": "Data Science with R",
+       "professor": "Kim Antunez"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "humanrights",
+   "name": "Human Rights and Humanitarian Action",
+   "shortName": "MHRHA",
+   "color": "#8e44ad",
+   "scientificAdvisor": "Antoine Bernard & Bruno Stagno Ugarte",
+   "blocks": [
+    {
+     "id": "hr-b1",
+     "name": "Human Rights Foundations I",
+     "num": "1",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "Introduction to International Human Rights Law and Humanitarian Principles",
+       "professor": "William Schabas, Katharina Rall, Sylvain Aubry, Elodie Andrault"
+      }
+     ]
+    },
+    {
+     "id": "hr-b2",
+     "name": "Human Rights: Thematic Frameworks",
+     "num": "2",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Economic, Social, Cultural and Environmental Rights",
+       "professor": "Sylvain Aubry, Katharina Rall, Marion Sandner"
+      },
+      {
+       "name": "International Humanitarian Law (IHL)",
+       "professor": "Rana Kharouf"
+      },
+      {
+       "name": "Governmental Diplomacy and Non-Governmental Advocacy for HR",
+       "professor": "Bruno Stagno Ugarte"
+      },
+      {
+       "name": "International Law and Protection of the Civilian Population",
+       "professor": "Ghazal Sotoudeh"
+      }
+     ]
+    },
+    {
+     "id": "hr-b3",
+     "name": "Human Rights Foundations II",
+     "num": "3",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "Human Rights and Humanitarian Action: Actors and Mechanisms",
+       "professor": "Antoine Bernard, William Schabas"
+      }
+     ]
+    },
+    {
+     "id": "hr-b4a",
+     "name": "Advocacy and Negotiation",
+     "num": "4A",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1from4",
+     "courses": [
+      {
+       "name": "Advocacy: Philosophy and Practice",
+       "professor": "Lex Paulson"
+      },
+      {
+       "name": "Introduction to Negotiation",
+       "professor": "Tina Robiolle"
+      },
+      {
+       "name": "Documenting, Reporting and Campaigning on Human Rights",
+       "professor": "Salvatore Sagues"
+      }
+     ]
+    },
+    {
+     "id": "hr-b4b",
+     "name": "Law and Security",
+     "num": "4B",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1from4",
+     "courses": [
+      {
+       "name": "Women's Resistance against Violence",
+       "professor": "Sacha Koulaeva, Tchérina Jerolon"
+      },
+      {
+       "name": "International Law in Fragile States of the MENA region",
+       "professor": "Alia Aoun"
+      },
+      {
+       "name": "Gender in Emergencies",
+       "professor": "Isadora Quay"
+      },
+      {
+       "name": "Capstone: International Law in Action",
+       "professor": "Omer Shatz"
+      },
+      {
+       "name": "Youth, Violence and Resistance in America",
+       "professor": "Elena Butti"
+      }
+     ]
+    },
+    {
+     "id": "hr-b4c",
+     "name": "Dilemmas and Challenges",
+     "num": "4C",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1from4",
+     "courses": [
+      {
+       "name": "Gender & Conflict: A HR Perspective",
+       "professor": "Elisabeth Marteu"
+      },
+      {
+       "name": "Case Studies on HR Protection: UN Security Council",
+       "professor": "Bruno Stagno Ugarte"
+      },
+      {
+       "name": "Introduction to Humanitarian Action",
+       "professor": "Elodie Andrault"
+      },
+      {
+       "name": "International Aid and Global Health",
+       "professor": "Serge Breysse, Camille Russo"
+      }
+     ]
+    },
+    {
+     "id": "hr-b5",
+     "name": "Politics and Human Security",
+     "num": "5",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "HR Impact of Countering Terrorism",
+       "professor": "Anne Charbord"
+      },
+      {
+       "name": "Management of Humanitarian Operations",
+       "professor": "Yvan Conoir"
+      },
+      {
+       "name": "Mass Cultural Violations/Crimes in Int. Law",
+       "professor": "Hirad Abtahi"
+      },
+      {
+       "name": "Humanitarian Action: Issues and Perspectives",
+       "professor": "Sébastien Trives"
+      },
+      {
+       "name": "Victims' Rights, International Criminal Law",
+       "professor": "Jeanne Sulzer"
+      },
+      {
+       "name": "International Law and Protection of Civilians, Displaced Persons",
+       "professor": "Ghazal Sotoudeh"
+      }
+     ]
+    },
+    {
+     "id": "hr-b6a",
+     "name": "Advocacy and Negotiation Advanced",
+     "num": "6A",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1from6",
+     "courses": [
+      {
+       "name": "Humanitarian Diplomacy and Negotiation",
+       "professor": "Alain Lempereur, Michele Pekar"
+      },
+      {
+       "name": "Advocacy & Organizing: Building Power for Change",
+       "professor": "Ana Babovic"
+      },
+      {
+       "name": "Strategic Nonviolent Action",
+       "professor": "Felip Daza"
+      },
+      {
+       "name": "Art And Human Rights",
+       "professor": "Fiana Gantheret"
+      }
+     ]
+    },
+    {
+     "id": "hr-b6b",
+     "name": "Law and Security Advanced",
+     "num": "6B",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1from6",
+     "courses": [
+      {
+       "name": "Engaging Armed Groups on IHL Norms",
+       "professor": "Stuart Maslen"
+      },
+      {
+       "name": "Reclaiming the Women, Peace & Security Agenda",
+       "professor": "Mireia Cano Vinas"
+      },
+      {
+       "name": "Technology, Human Rights, Humanitarian Action",
+       "professor": "Maria Gabriellsen Jumbert"
+      }
+     ]
+    },
+    {
+     "id": "hr-b6c",
+     "name": "Investigations and Project Management",
+     "num": "6C",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1from6",
+     "courses": [
+      {
+       "name": "Investigate, Expose, Change",
+       "professor": "Sacha Koulaeva"
+      },
+      {
+       "name": "Project Management and Evaluation of Humanitarian Action",
+       "professor": "Christelle Eyraud, Marianne Viot"
+      },
+      {
+       "name": "NGO & Management",
+       "professor": "Vincent Pradier"
+      },
+      {
+       "name": "Sexual & Gender-Based Violence in Conflict Zones",
+       "professor": "Nazand Begikhani"
+      }
+     ]
+    },
+    {
+     "id": "hum-quant",
+     "name": "Quantitative Skills",
+     "num": "QS",
+     "semester": "Both",
+     "year": 1,
+     "rule": "pick1",
+     "isQuant": true,
+     "courses": [
+      {
+       "name": "Statistical Reasoning with STATA",
+       "professor": "François Briatte"
+      },
+      {
+       "name": "Data Science with R",
+       "professor": "Kim Antunez"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "environment",
+   "name": "Environmental Policy",
+   "shortName": "MENP",
+   "color": "#16a085",
+   "scientificAdvisor": "Shiv Someshwar",
+   "blocks": [
+    {
+     "id": "env-b1",
+     "name": "Environmental Economics",
+     "num": "1",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Environmental Economics: Policy, Damages and Distribution",
+       "professor": "Katrin Millock",
+       "lecture": true
+      },
+      {
+       "name": "Environmental and Resource Economics",
+       "professor": "Louis Gaëtan Giraudet",
+       "lecture": true
+      },
+      {
+       "name": "Applied Environmental and Ecological Macroeconomics",
+       "professor": "Meriem Hamdi-Cherif, Benjamin Largier, Paul Malliet"
+      }
+     ]
+    },
+    {
+     "id": "env-b2",
+     "name": "Sciences and Policies",
+     "num": "2",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "From Climate Sciences to Climate Intervention?",
+       "professor": "Anni Määttänen, François Ravetta"
+      },
+      {
+       "name": "Major Oceanic Environmental Challenges",
+       "professor": "Damien Cardinal, Sabrina Speich, Cedric Cotte"
+      },
+      {
+       "name": "Ecological Science and Nature Based Solutions",
+       "professor": "Sébastien Barot"
+      },
+      {
+       "name": "Climate Geopolitics",
+       "professor": "François Gemenne"
+      },
+      {
+       "name": "Climate, Gender, Environmental Justice",
+       "professor": "Susan Paulson"
+      },
+      {
+       "name": "Introduction aux principes du droit de l'environnement",
+       "professor": "Luca D'Ambrosio",
+       "language": "fr"
+      },
+      {
+       "name": "Climate change and security",
+       "professor": "Angélique Palle"
+      },
+      {
+       "name": "Fundamentals of Global Health Policy",
+       "professor": "Louis Pizarro"
+      }
+     ]
+    },
+    {
+     "id": "env-b3",
+     "name": "Climate",
+     "num": "3",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Climate Geopolitics",
+       "professor": "François Gemenne"
+      },
+      {
+       "name": "Adaptation to Climate Change in SIDS",
+       "professor": "Carola Kloeck, Ellen Ledger"
+      },
+      {
+       "name": "Critical Political Ecology of Desalinisation",
+       "professor": "Isabel Ruck"
+      },
+      {
+       "name": "Global Warming: Identification and Mitigation",
+       "professor": "Yamina Saheb"
+      },
+      {
+       "name": "Interlinkages of Biodiversity and Climate Change",
+       "professor": "Diana Mangalagiu"
+      }
+     ]
+    },
+    {
+     "id": "env-b4",
+     "name": "Governance",
+     "num": "4",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Théories et politiques de la décroissance",
+       "professor": "Luc Semal",
+       "language": "fr"
+      },
+      {
+       "name": "Ocean Governance and Marine Policy",
+       "professor": "Glen Wright, Klaudija Cremers"
+      },
+      {
+       "name": "Global Water Governance",
+       "professor": "Xavier Leflaive, Anna Dupont, Virginie Dumoulin"
+      },
+      {
+       "name": "Tackling Climate Negotiations",
+       "professor": "Agostino Inguscio, Duccio Tenti, Silvia Anna Ainio"
+      },
+      {
+       "name": "Geopolitics and Global Governance of Sustainable Development",
+       "professor": "Duccio Tenti, Erik Burckhardt"
+      }
+     ]
+    },
+    {
+     "id": "env-b5",
+     "name": "Environmental Management",
+     "num": "5",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Sustainable Transport",
+       "professor": "Michel Noussan"
+      },
+      {
+       "name": "Climate Adaptation: from concepts to collective action",
+       "professor": "Christophe Buffet, Catherine Simonet, Melody Braun"
+      },
+      {
+       "name": "Soils Matter",
+       "professor": "Jean-Luc Chotte"
+      },
+      {
+       "name": "Environmental and Climate Litigation",
+       "professor": "Marta Torre Schaub"
+      },
+      {
+       "name": "Addressing Global Plastic Pollution",
+       "professor": "Nathalie Gontard"
+      }
+     ]
+    },
+    {
+     "id": "env-b6",
+     "name": "Sustainable Finance",
+     "num": "6",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Financing Water for Sustainable Development",
+       "professor": "Benjamin Gestin, Xavier Leflaive"
+      },
+      {
+       "name": "Financing Environmental Projects",
+       "professor": "Pierre Dechamps"
+      },
+      {
+       "name": "Finance and Nature",
+       "professor": "Camille Maclet, Marine de Bazelaire de Rupierre"
+      },
+      {
+       "name": "Urban Climate Finance",
+       "professor": "Priscilla Negreiros, Emmanuelle Nasse Bridier"
+      }
+     ]
+    },
+    {
+     "id": "env-quant",
+     "name": "Quantitative Skills",
+     "num": "QS",
+     "semester": "Both",
+     "year": 1,
+     "rule": "pick1",
+     "isQuant": true,
+     "courses": [
+      {
+       "name": "Statistical Reasoning with STATA",
+       "professor": "François Briatte"
+      },
+      {
+       "name": "Data Science with R",
+       "professor": "Kim Antunez"
+      },
+      {
+       "name": "Initiation to the Carbon Suite",
+       "professor": "Constance Laloye, Floriane Ortega, Nathan Schwaar-Leblanc"
+      },
+      {
+       "name": "Modeling in Environmental Policy",
+       "professor": "Emmanuel Dormy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "name": "International Energy Transitions",
+   "shortName": "MIET",
+   "color": "#d35400",
+   "scientificAdvisor": "Michal Meidan, Catharina Sikow-Magny",
+   "blocks": [
+    {
+     "id": "iet-b1",
+     "name": "Dilemmas of Energy Transitions",
+     "num": "1",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "Dilemmas of Energy Transitions",
+       "professor": "Michal Meidan, Giacomo Luciani"
+      }
+     ]
+    },
+    {
+     "id": "iet-b2",
+     "name": "Energy Economics",
+     "num": "2",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "Energy Economics",
+       "professor": "Daniel Camos, Anna Creti, Edouard Civel"
+      }
+     ]
+    },
+    {
+     "id": "iet-b3",
+     "name": "Energy Markets",
+     "num": "3",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "Energy Markets",
+       "professor": "Philippe Vassilopoulos, Gergely Molnar, Joel Couse"
+      }
+     ]
+    },
+    {
+     "id": "iet-b4",
+     "name": "Energy Governance",
+     "num": "4",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Nuclear Energy Fundamentals",
+       "professor": "Valérie Faudon, Frank Carre"
+      },
+      {
+       "name": "Energy Industry: Business, Strategy and Finance",
+       "professor": "Arash Farnoosh, Raphaël Ventre"
+      },
+      {
+       "name": "System Integration of Renewable Electricity",
+       "professor": "Arthur Henriot, Elsa Merckel"
+      }
+     ]
+    },
+    {
+     "id": "iet-b5",
+     "name": "Energy Geopolitics",
+     "num": "5",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Energy Landscape Analysis",
+       "professor": "Thierry Bros"
+      },
+      {
+       "name": "Energy Security",
+       "professor": "Anne-Sophie Corbeau"
+      },
+      {
+       "name": "The Geopolitics of Decarbonization",
+       "professor": "Thibaut Voita"
+      }
+     ]
+    },
+    {
+     "id": "iet-b6",
+     "name": "Tools and Technologies for Energy Transitions",
+     "num": "6",
+     "semester": "Spring",
+     "year": 2,
+     "rule": "pick1",
+     "courses": [
+      {
+       "name": "Electricity Market Design",
+       "professor": "Timon Dubbeling"
+      },
+      {
+       "name": "Understanding the Hydrogen Value Chain",
+       "professor": "Johan Dreyer"
+      },
+      {
+       "name": "Designing Energy Policy in Europe",
+       "professor": "Catharina Sikow-Magny"
+      },
+      {
+       "name": "International Natural Gas Markets",
+       "professor": "Coby Van der Linde, Luca Franza, James Henderson"
+      }
+     ]
+    },
+    {
+     "id": "ene-quant",
+     "name": "Quantitative Skills",
+     "num": "QS",
+     "semester": "Both",
+     "year": 1,
+     "rule": "pick1",
+     "isQuant": true,
+     "courses": [
+      {
+       "name": "Statistical Reasoning with STATA",
+       "professor": "François Briatte"
+      },
+      {
+       "name": "Data Science with R",
+       "professor": "Kim Antunez"
+      },
+      {
+       "name": "Introduction to Energy Modelling Fundamentals",
+       "professor": "François Cattier, Marco Baroni, Erica Ramirez"
+      },
+      {
+       "name": "Introduction to Energy Modelling (Advanced)",
+       "professor": "François Cattier, Marco Baroni"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technology",
+   "name": "Technology and Global Affairs",
+   "shortName": "MTGA",
+   "color": "#2980b9",
+   "scientificAdvisor": "Ignasi Guardans",
+   "blocks": [
+    {
+     "id": "tga-b0",
+     "name": "Intensive Pre-Semester Bootcamp",
+     "num": "0",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "Intensive Pre-Semester Bootcamp",
+       "professor": "Sebastien Corniglion"
+      }
+     ]
+    },
+    {
+     "id": "tga-b1",
+     "name": "Fundamentals of Technology",
+     "num": "1",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "Fundamentals of Technology and its Societal Impact",
+       "professor": "Alex Kindelciani"
+      }
+     ]
+    },
+    {
+     "id": "tga-b2",
+     "name": "Technology and Citizenship",
+     "num": "2",
+     "semester": "Fall",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "Political Participation and Citizenship in the Digital Age",
+       "professor": "Caterina Froio"
+      }
+     ]
+    },
+    {
+     "id": "tga-b3",
+     "name": "Technology and Global Prosperity 1/2",
+     "num": "3",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "Governing the Digital Economy",
+       "professor": "Beatriz Kira"
+      }
+     ]
+    },
+    {
+     "id": "tga-b4",
+     "name": "Technology and Global Prosperity 2/2",
+     "num": "4",
+     "semester": "Spring",
+     "year": 1,
+     "rule": "mandatory",
+     "courses": [
+      {
+       "name": "Technology for Global Challenges",
+       "professor": "Emmanuel Letouze"
+      }
+     ]
+    },
+    {
+     "id": "tec-quant",
+     "name": "Quantitative Skills",
+     "num": "QS",
+     "semester": "Both",
+     "year": 1,
+     "rule": "pick1",
+     "isQuant": true,
+     "courses": [
+      {
+       "name": "Statistical Reasoning with STATA",
+       "professor": "François Briatte"
+      },
+      {
+       "name": "Data Science with R",
+       "professor": "Kim Antunez"
+      },
+      {
+       "name": "Programming, Databases, and ML Foundations for Decision-Makers",
+       "professor": "Hanna Abi Akl, Sebastien Corniglion"
+      },
+      {
+       "name": "Cloud computing 101",
+       "professor": "Trishala Suresh"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "concentrations": {
+  "regional": [
+   "African Studies",
+   "Asian Studies",
+   "European Studies",
+   "The Americas",
+   "Middle Eastern Studies"
+  ],
+  "thematic": [
+   "Agriculture and Food",
+   "Diplomacy",
+   "Environment and Sustainability",
+   "Gender Studies",
+   "Global Economy",
+   "Global Health",
+   "Global Risks",
+   "Human Rights",
+   "Intelligence Studies",
+   "Methods",
+   "Media and Writing",
+   "Migration",
+   "Project Management"
+  ]
+ },
+ "concentrationCourses": {
+  "African Studies": {
+   "fall": [
+    {
+     "name": "Gestion des crises sécuritaires en Afrique",
+     "professor": "Laurent de Saint Blaquat",
+     "language": "fr"
+    },
+    {
+     "name": "Development for Peace: Thinking Politically",
+     "professor": "Juana de Catheu, Romain Galgani"
+    },
+    {
+     "name": "Fundamentals of Global Health Policy",
+     "professor": "Louis Pizarro"
+    }
+   ],
+   "spring": [
+    {
+     "name": "Access to Energy in Developing Countries",
+     "professor": "Philippe Copinschi, Alexandre Galicier"
+    },
+    {
+     "name": "Country Development Strategies",
+     "professor": "William Mako"
+    },
+    {
+     "name": "From War to Peace- and State-Building",
+     "professor": "Judith Gardner"
+    }
+   ]
+  },
+  "Asian Studies": {
+   "fall": [
+    {
+     "name": "Introduction to Contemporary Geopolitics",
+     "professor": "Vuk Jeremic"
+    },
+    {
+     "name": "Advanced introduction to IR & Foreign Policy Analysis",
+     "professor": "Hugo Meijer"
+    }
+   ],
+   "spring": [
+    {
+     "name": "The Role of the EU in the Asia-Pacific",
+     "professor": "Gunnar Wiegand"
+    },
+    {
+     "name": "China's Diplomacy & the Global South",
+     "professor": "Alvaro Mendez"
+    },
+    {
+     "name": "Regional Governance in East Asia and the Asia-Pacific",
+     "professor": "Gordon Friedrichs"
+    }
+   ]
+  },
+  "European Studies": {
+   "fall": [
+    {
+     "name": "Analysis of EU Foreign Policy",
+     "professor": "Tom Delreux"
+    },
+    {
+     "name": "European Security and Defence Policy",
+     "professor": "Antonio Missiroli"
+    },
+    {
+     "name": "Europe, Toward a Revolution in Strategic Affairs",
+     "professor": "Camille Grand"
+    },
+    {
+     "name": "Economics and Globalization",
+     "professor": "Giorgio Barba Navaretti"
+    }
+   ],
+   "spring": [
+    {
+     "name": "EU Foreign Policy and Geopolitical Competition",
+     "professor": "Luigi Lonardo"
+    },
+    {
+     "name": "The EU in a Fractured World",
+     "professor": "Gustavo Martin Prada"
+    },
+    {
+     "name": "The EU as a Defence Actor",
+     "professor": "João Cravinho"
+    },
+    {
+     "name": "European Diplomacy in Practice",
+     "professor": "Nicu Popescu"
+    },
+    {
+     "name": "Designing Energy Policy in Europe",
+     "professor": "Catharina Sikow-Magny"
+    }
+   ]
+  },
+  "The Americas": {
+   "fall": [
+    {
+     "name": "Populism and the Crisis of Democracy",
+     "professor": "Yascha Mounk"
+    },
+    {
+     "name": "America and the World",
+     "professor": "Celia Belin, Giovanna De Maio"
+    }
+   ],
+   "spring": [
+    {
+     "name": "Foreign Policy in Latin America",
+     "professor": "Guillaume Long"
+    },
+    {
+     "name": "US Diplomacy and Foreign Policy since WWII",
+     "professor": "Jorge Castañeda"
+    },
+    {
+     "name": "Youth, Violence and Resistance in America",
+     "professor": "Elena Butti"
+    }
+   ]
+  },
+  "Middle Eastern Studies": {
+   "fall": [
+    {
+     "name": "Introduction to Contemporary Geopolitics",
+     "professor": "Vuk Jeremic"
+    }
+   ],
+   "spring": [
+    {
+     "name": "Foreign Policies in the Middle East",
+     "professor": "Mohamed-Ali Adraoui"
+    },
+    {
+     "name": "International Law in Fragile States (MENA)",
+     "professor": "Alia Aoun"
+    }
+   ]
+  },
+  "Agriculture and Food": {
+   "fall": [
+    {
+     "name": "Agriculture and Food in the Global Agenda",
+     "professor": "Pierre Marie Aubert"
+    }
+   ],
+   "spring": [
+    {
+     "name": "The Politics of Global Food Security",
+     "professor": "Christopher Hegadorn"
+    },
+    {
+     "name": "Global Poverty",
+     "professor": "Olivier de Schutter"
+    }
+   ]
+  },
+  "Diplomacy": {
+   "fall": [
+    {
+     "name": "Diplomatic Practices in the World",
+     "professor": "Christian Lequesne"
+    },
+    {
+     "name": "Analyse de la politique étrangère",
+     "professor": "Frédéric Ramel",
+     "language": "fr"
+    },
+    {
+     "name": "Grand Strategy in Diplomacy Past and Present",
+     "professor": "Bruno Stagno Ugarte"
+    },
+    {
+     "name": "Today's Public Diplomacy",
+     "professor": "Odette Tomescu-Hatto"
+    },
+    {
+     "name": "Geoeconomics and Diplomacy",
+     "professor": "Victor Luiz Do Prado, Howard Davies, Paolo Guerrieri"
+    },
+    {
+     "name": "Navigating High-Stakes Negotiations",
+     "professor": "Sigrid Kaag"
+    },
+    {
+     "name": "The Politics of Influence",
+     "professor": "Silvana Koch-Mehrin"
+    }
+   ],
+   "spring": [
+    {
+     "name": "Art of Peace: Mediation & Negotiation",
+     "professor": "Arthur Boutellis, Anne Savey"
+    },
+    {
+     "name": "Cultural Diplomacy Beyond the National Interest",
+     "professor": "Francesco Bandarin"
+    },
+    {
+     "name": "Science and Tech Diplomacy",
+     "professor": "Stéphanie Balme"
+    },
+    {
+     "name": "Strategy in Governmental Diplomacy",
+     "professor": "Bruno Stagno Ugarte"
+    },
+    {
+     "name": "Diplomatic engineering and political advising",
+     "professor": "Jacques Audibert"
+    },
+    {
+     "name": "Securing Resources for Multilateral Organizations",
+     "professor": "Golda El Khoury"
+    },
+    {
+     "name": "Managing Diplomatic Crises",
+     "professor": "Stéphane Romatet"
+    },
+    {
+     "name": "Principles of Wartime Diplomacy",
+     "professor": "Dmytro Kuleba"
+    }
+   ]
+  },
+  "Environment and Sustainability": {
+   "fall": [
+    {
+     "name": "Environmental Economics",
+     "professor": "Katrin Millock"
+    },
+    {
+     "name": "Climate Geopolitics",
+     "professor": "François Gemenne"
+    },
+    {
+     "name": "Climate, Gender, Environmental Justice",
+     "professor": "Susan Paulson"
+    },
+    {
+     "name": "Environmental and Resource Economics",
+     "professor": "Louis Gaëtan Giraudet"
+    },
+    {
+     "name": "Climate change and security",
+     "professor": "Angélique Palle"
+    }
+   ],
+   "spring": [
+    {
+     "name": "Tackling Climate Negotiations",
+     "professor": "Agostino Inguscio, Duccio Tenti"
+    },
+    {
+     "name": "Geopolitics and Global Governance of Sustainable Development",
+     "professor": "Duccio Tenti, Erik Burckhardt"
+    },
+    {
+     "name": "International Environmental Governance",
+     "professor": "Oliver Brown"
+    },
+    {
+     "name": "Environmental and Climate Litigation",
+     "professor": "Marta Torre Schaub"
+    },
+    {
+     "name": "Addressing Global Plastic Pollution",
+     "professor": "Nathalie Gontard"
+    }
+   ]
+  },
+  "Gender Studies": {
+   "fall": [
+    {
+     "name": "Gender and Development in Theory and Practice",
+     "professor": "Maxime Forest"
+    },
+    {
+     "name": "Gender and Human Rights",
+     "professor": "Elisabeth Marteu"
+    },
+    {
+     "name": "Climate, Gender, Environmental Justice",
+     "professor": "Susan Paulson"
+    }
+   ],
+   "spring": [
+    {
+     "name": "Women's Resistance against Violence",
+     "professor": "Sacha Koulaeva, Tchérina Jerolon"
+    },
+    {
+     "name": "Gender & Conflict: A HR Perspective",
+     "professor": "Elisabeth Marteu"
+    },
+    {
+     "name": "Gender in Emergencies",
+     "professor": "Isadora Quay"
+    },
+    {
+     "name": "Reclaiming the Women, Peace & Security Agenda",
+     "professor": "Mireia Cano Vinas"
+    },
+    {
+     "name": "From War to Peace- and State-Building: a gendered perspective",
+     "professor": "Judith Gardner"
+    }
+   ]
+  },
+  "Global Economy": {
+   "fall": [
+    {
+     "name": "Global Economics Governance",
+     "professor": "Jérôme Sgard"
+    },
+    {
+     "name": "Global Financial Regulation",
+     "professor": "Howard Davies"
+    },
+    {
+     "name": "International Political Economy",
+     "professor": "Jean-Pierre Landau"
+    },
+    {
+     "name": "Economics and Globalization",
+     "professor": "Giorgio Barba Navaretti"
+    },
+    {
+     "name": "International Trade",
+     "professor": "Thierry Mayer"
+    }
+   ],
+   "spring": [
+    {
+     "name": "Managing Sovereign Debt",
+     "professor": "Paola Subacchi, Jean-Pierre Landau"
+    },
+    {
+     "name": "The role of central banks",
+     "professor": "Howard Davies"
+    },
+    {
+     "name": "Introduction to Green Finance",
+     "professor": "Jean-Stéphane Mesonnier"
+    },
+    {
+     "name": "The Future of Money",
+     "professor": "Jean-Pierre Landau, Marnix Armand"
+    },
+    {
+     "name": "Diplomacy and Global Economy",
+     "professor": "Paolo Guerrieri"
+    },
+    {
+     "name": "International Economics in New Times",
+     "professor": "Miroslav Beblavy"
+    }
+   ]
+  },
+  "Global Risks": {
+   "fall": [
+    {
+     "name": "Strategy and Foresight",
+     "professor": "Christophe Gué, Bastian Dufilhol, Nicolas Minvielle"
+    },
+    {
+     "name": "Cybersecurity: operational challenges",
+     "professor": "Matthieu Barthe, Adrien Gevaudan"
+    },
+    {
+     "name": "Fundamentals of International Security",
+     "professor": "Olivier Schmitt"
+    }
+   ],
+   "spring": [
+    {
+     "name": "Hybrid Threats",
+     "professor": "Nicolas de Pedro, Alejandro Romero"
+    },
+    {
+     "name": "WMD Counter-Proliferation",
+     "professor": "Fouad El Khatib"
+    },
+    {
+     "name": "The New Nuclear Order and Disorder",
+     "professor": "Camille Grand, Mélanie Rosselet"
+    },
+    {
+     "name": "Anticipating Security Risks and Threats",
+     "professor": "Eric Sangar"
+    },
+    {
+     "name": "Understanding and Responding to Violent Extremism",
+     "professor": "Shahrbanou Tadjbakhsh"
+    }
+   ]
+  },
+  "Human Rights": {
+   "fall": [
+    {
+     "name": "Introduction to International Human Rights Law",
+     "professor": "William Schabas et al."
+    },
+    {
+     "name": "Economic, Social, Cultural and Environmental Rights",
+     "professor": "Sylvain Aubry, Katharina Rall, Marion Sandner"
+    },
+    {
+     "name": "Governmental Diplomacy and Non-Governmental Advocacy for HR",
+     "professor": "Bruno Stagno Ugarte"
+    },
+    {
+     "name": "International Law and Protection of the Civilian Population",
+     "professor": "Ghazal Sotoudeh"
+    }
+   ],
+   "spring": [
+    {
+     "name": "Advocacy: Philosophy and Practice",
+     "professor": "Lex Paulson"
+    },
+    {
+     "name": "Case Studies on HR Protection: UN Security Council",
+     "professor": "Bruno Stagno Ugarte"
+    },
+    {
+     "name": "Victims' Rights, International Criminal Law",
+     "professor": "Jeanne Sulzer"
+    },
+    {
+     "name": "Humanitarian Diplomacy and Negotiation",
+     "professor": "Alain Lempereur, Michele Pekar"
+    }
+   ]
+  },
+  "Intelligence Studies": {
+   "fall": [
+    {
+     "name": "Cybersecurity: operational challenges",
+     "professor": "Matthieu Barthe, Adrien Gevaudan"
+    },
+    {
+     "name": "Strategy and Foresight",
+     "professor": "Christophe Gué et al."
+    }
+   ],
+   "spring": [
+    {
+     "name": "Navigating the Futures: Foresight",
+     "professor": "Mélissa Levaillant, Antoine Maire"
+    },
+    {
+     "name": "Terrorists, Kingpins and Cybercriminals",
+     "professor": "Christina Schori Liang"
+    }
+   ]
+  },
+  "Methods": {
+   "fall": [
+    {
+     "name": "Statistical Reasoning with STATA",
+     "professor": "François Briatte"
+    },
+    {
+     "name": "Data Science with R",
+     "professor": "Kim Antunez"
+    }
+   ],
+   "spring": [
+    {
+     "name": "Applied Econometrics with Stata - Beginners",
+     "professor": "Andrea Pop-Catalisan, Dilek Sevinc"
+    },
+    {
+     "name": "Applied Econometrics with Stata - Advanced",
+     "professor": "Aviman Satpathy"
+    },
+    {
+     "name": "Impact Evaluation",
+     "professor": "Thomas Escande"
+    },
+    {
+     "name": "Advanced Policy Evaluation",
+     "professor": "Jack Willis"
+    }
+   ]
+  },
+  "Migration": {
+   "spring": [
+    {
+     "name": "Youth, Violence and Resistance in America",
+     "professor": "Elena Butti"
+    },
+    {
+     "name": "Human Security",
+     "professor": "Shahrbanou Tadjbakhsh"
+    }
+   ]
+  },
+  "Project Management": {
+   "spring": [
+    {
+     "name": "Approaches to Project Management",
+     "professor": "Saskia Ravesloot, Rachel Brock"
+    },
+    {
+     "name": "Project Management and Evaluation of Humanitarian Action",
+     "professor": "Christelle Eyraud, Marianne Viot"
+    },
+    {
+     "name": "NGO & Management",
+     "professor": "Vincent Pradier"
+    },
+    {
+     "name": "Crafting the gameplan: Strategic Planning",
+     "professor": "Oliver Brown"
+    },
+    {
+     "name": "Rethinking Partnerships for Greater Development Impact",
+     "professor": "Sophie Le Mouel Picone"
+    }
+   ]
+  }
+ },
+ "formationCommune": [
+  {
+   "name": "History of the Global Economy",
+   "professor": "Kevin O'Rourke",
+   "semester": "Fall",
+   "timeslot": "Mon 10:15-12:15",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "La planète Terre, une planète habitable",
+   "professor": "Marc Chaussidon, Jérôme Gaillardet",
+   "semester": "Fall",
+   "timeslot": "Mon 10:15-12:15",
+   "language": "fr"
+  },
+  {
+   "name": "Des controverses contemporaines sur l'application du principe d'égalité",
+   "professor": "Réjane Sénac",
+   "semester": "Fall",
+   "timeslot": "Mon 10:15-12:15",
+   "language": "fr",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "Democracy in the Age of Populism",
+   "professor": "Yascha Mounk",
+   "semester": "Fall",
+   "timeslot": "Mon 10:15-12:15"
+  },
+  {
+   "name": "The Economics of Poverty",
+   "professor": "Jack Willis",
+   "semester": "Fall",
+   "timeslot": "Mon 17:00-19:00",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "Démocratie, philanthropie et influence",
+   "professor": "Julia Cagé",
+   "semester": "Fall",
+   "timeslot": "Tue 10:15-12:15",
+   "language": "fr"
+  },
+  {
+   "name": "Democracy in Europe - Backsliding and competition",
+   "professor": "Jan Rovny, Ronja Sczepanski",
+   "semester": "Fall",
+   "timeslot": "Tue 10:15-12:15"
+  },
+  {
+   "name": "The Limits of Political Analysis",
+   "professor": "Colin Hay",
+   "semester": "Fall",
+   "timeslot": "Tue 10:15-12:15",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "Law and Economics: History, Theory and Critique",
+   "professor": "Dina Waked",
+   "semester": "Fall",
+   "timeslot": "Tue 10:15-12:15",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "La vie sociale des données",
+   "professor": "Jean-Philippe Cointet, Olivier Martin",
+   "semester": "Fall",
+   "timeslot": "Tue 10:15-12:15",
+   "language": "fr"
+  },
+  {
+   "name": "Figures et trajectoires du constitutionnalisme",
+   "professor": "Guillaume Tusseau",
+   "semester": "Fall",
+   "timeslot": "Tue 14:45-16:45",
+   "language": "fr",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "State, Organized Crime and the Mafia",
+   "professor": "Federico Varese",
+   "semester": "Fall",
+   "timeslot": "Tue 14:45-16:45",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "Témoigner des violences de masse, écrire les génocides",
+   "professor": "Frédérique Leichter-Flack",
+   "semester": "Fall",
+   "timeslot": "Tue 14:45-16:45",
+   "language": "fr"
+  },
+  {
+   "name": "Education Policy: Global Issues and Possibility",
+   "professor": "Lucrecia Santibanez",
+   "semester": "Fall",
+   "timeslot": "Tue 14:45-16:45"
+  },
+  {
+   "name": "Citoyenneté, violence et politique en Afrique",
+   "professor": "Richard Banégas",
+   "semester": "Fall",
+   "timeslot": "Tue 14:45-16:45",
+   "language": "fr",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "Geopolitics of migrations",
+   "professor": "Thomas Lacroix",
+   "semester": "Fall",
+   "timeslot": "Tue 14:45-16:45"
+  },
+  {
+   "name": "Art et société",
+   "professor": "Pierre François",
+   "semester": "Fall",
+   "timeslot": "Wed 12:30-14:30",
+   "language": "fr"
+  },
+  {
+   "name": "Classe, genre, race : inégalités et intersections",
+   "professor": "Émilie Biland-Curinier",
+   "semester": "Fall",
+   "timeslot": "Wed 12:30-14:30",
+   "language": "fr"
+  },
+  {
+   "name": "Anthropologie des catastrophes",
+   "professor": "Sandrine Revet, Maëlle Calandra",
+   "semester": "Fall",
+   "timeslot": "Wed 12:30-14:30",
+   "language": "fr"
+  },
+  {
+   "name": "The International Politics of Africa",
+   "professor": "Ricardo Soares de Oliveira",
+   "semester": "Fall",
+   "timeslot": "Wed 12:30-14:30"
+  },
+  {
+   "name": "History of Capitalism in the United States",
+   "professor": "Jonathan Levy",
+   "semester": "Fall",
+   "timeslot": "Wed 12:30-14:30"
+  },
+  {
+   "name": "Global Security Law and New Technologies",
+   "professor": "Rebecca Mignot-Mahdavi",
+   "semester": "Fall",
+   "timeslot": "Thu 8:00-10:00",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "Gender and the Law: Convergences and Divergences in Latin America",
+   "professor": "Helena Alviar",
+   "semester": "Fall",
+   "timeslot": "Thu 8:00-10:00"
+  },
+  {
+   "name": "Qu'est-ce que consentir ?",
+   "professor": "Frédéric Gros",
+   "semester": "Fall",
+   "timeslot": "Fri 14:45-16:45",
+   "language": "fr"
+  },
+  {
+   "name": "Sociologie des organisations",
+   "professor": "Henri Bergeron, Patrick Castel",
+   "semester": "Spring",
+   "timeslot": "Mon 10:15-12:15",
+   "language": "fr"
+  },
+  {
+   "name": "The Economics of Discrimination",
+   "professor": "Claire Montialoux",
+   "semester": "Spring",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "From Non Alignment to 'Plurilateralism': India's Foreign Policy",
+   "professor": "Christophe Jaffrelot",
+   "semester": "Spring"
+  },
+  {
+   "name": "Le droit face à l'urgence écologique",
+   "professor": "Laurent Neyret",
+   "semester": "Spring",
+   "language": "fr"
+  },
+  {
+   "name": "Recompositions politiques du Maghreb et du Moyen-Orient contemporains",
+   "professor": "Laurent Bonnefoy",
+   "semester": "Spring",
+   "timeslot": "Tue 10:15-12:15",
+   "language": "fr"
+  },
+  {
+   "name": "Global Inequality and Sustainability",
+   "professor": "Lucas Chancel",
+   "semester": "Spring"
+  },
+  {
+   "name": "La Biodiversité : définition, déclin et solutions",
+   "professor": "Philippe Grandcolas",
+   "semester": "Spring",
+   "language": "fr"
+  },
+  {
+   "name": "Digital and AI-related challenges at the crossroads of Culture, Economics and Politics",
+   "professor": "Carlo Santagiustina",
+   "semester": "Spring"
+  },
+  {
+   "name": "Comprendre la 'raison d'État' pour comprendre l'État",
+   "professor": "Dominique Reynié",
+   "semester": "Spring",
+   "language": "fr"
+  },
+  {
+   "name": "Ocean and the Earth Climate",
+   "professor": "Sabrina Speich, Laurent Bopp",
+   "semester": "Spring",
+   "timeslot": "Tue 14:45-16:45"
+  },
+  {
+   "name": "Les dynamiques du fait religieux dans le monde contemporain",
+   "professor": "Alain Dieckhoff, Stéphane Lacroix",
+   "semester": "Spring",
+   "type": "Approfondissement",
+   "language": "fr"
+  },
+  {
+   "name": "Religion and Populism",
+   "professor": "Nadia Marzouki",
+   "semester": "Spring",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "Experimentation in the social sciences",
+   "professor": "Martin Aranguren",
+   "semester": "Spring",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "Introduction à l'histoire de l'art, 19e-21e siècles",
+   "professor": "Laurence Bertrand Dorléac",
+   "semester": "Spring",
+   "timeslot": "Wed 10:15-12:15",
+   "language": "fr"
+  },
+  {
+   "name": "Épidémies, pouvoirs et sociétés",
+   "professor": "Étienne Nouguez",
+   "semester": "Spring",
+   "language": "fr"
+  },
+  {
+   "name": "Gender, Economics and Societies",
+   "professor": "Hélène Périvier",
+   "semester": "Spring"
+  },
+  {
+   "name": "The Work of Rivers: A History of the Global Water Crisis",
+   "professor": "Giacomo Parrinello",
+   "semester": "Spring"
+  },
+  {
+   "name": "Comprendre et contenir la guerre 'totale' au 21ème siècle",
+   "professor": "Benoît Pélopidas, Frédéric Ramel",
+   "semester": "Spring",
+   "type": "Approfondissement",
+   "language": "fr"
+  },
+  {
+   "name": "Philosophies of Worldmaking",
+   "professor": "Jean D'Aspremont",
+   "semester": "Spring",
+   "type": "Approfondissement"
+  },
+  {
+   "name": "The United States in the World: U.S. Foreign Policy",
+   "professor": "Mario Del Pero",
+   "semester": "Spring",
+   "timeslot": "Thu 8:00-10:00"
+  },
+  {
+   "name": "Social Inequality across the Life Course",
+   "professor": "Bastian Betthaeuser",
+   "semester": "Spring",
+   "timeslot": "Thu 8:00-10:00"
+  },
+  {
+   "name": "Democracy, parties and elections in Europe",
+   "professor": "Emiliano Grossman",
+   "semester": "Spring",
+   "timeslot": "Fri 14:45-16:45"
+  },
+  {
+   "name": "Chinese Political Culture through History",
+   "professor": "Pierre Fuller",
+   "semester": "Spring",
+   "timeslot": "Fri 14:45-16:45",
+   "type": "Approfondissement"
+  }
+ ],
+ "languageCourses": [
+  {
+   "name": "Arabic",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ]
+  },
+  {
+   "name": "Chinese",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ]
+  },
+  {
+   "name": "English",
+   "levels": [
+    "B2",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "French as a Foreign Language (FLE)",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "French Sign Language (LSF)",
+   "levels": [
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "name": "German",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ]
+  },
+  {
+   "name": "Hebrew",
+   "levels": [
+    "A1",
+    "A2",
+    "B1"
+   ]
+  },
+  {
+   "name": "Italian",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ]
+  },
+  {
+   "name": "Japanese",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "name": "Portuguese",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "name": "Russian",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ]
+  },
+  {
+   "name": "Spanish",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ]
+  }
+ ]
+}

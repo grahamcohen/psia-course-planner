@@ -1,0 +1,539 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PSIA Course Planner</title><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:'DM Sans',sans-serif;background:#f6f4f0;color:#1a1a2e;line-height:1.6}
+.hero{background:#1a1a2e;color:#fff;padding:2rem 1.5rem;text-align:center;position:relative}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#c0392b,#d4a017,#c0392b)}
+.hero h1{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(1.6rem,4vw,2.5rem);font-weight:400}
+.hero .sub{font-size:.85rem;color:rgba(255,255,255,.5);margin-top:.2rem}
+.bbtn{position:absolute;left:1rem;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.1);border:none;color:#fff;padding:.35rem .7rem;border-radius:6px;cursor:pointer;font-family:inherit;font-size:.82rem}
+.bbtn:hover{background:rgba(255,255,255,.2)}
+.wrap{max-width:1100px;margin:0 auto;padding:1.5rem}
+.progs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;margin-top:1rem}
+.pc{background:#fff;border-radius:10px;border:1px solid #ddd8d0;padding:1.3rem;cursor:pointer;transition:box-shadow .2s,transform .15s}
+.pc:hover{box-shadow:0 4px 12px rgba(0,0,0,.08);transform:translateY(-2px)}
+.pc h3{font-family:'Instrument Serif',Georgia,serif;font-size:1.15rem;font-weight:400;margin-bottom:.2rem}
+.pc .m{font-size:.78rem;color:#8888a0}
+.pc .sn{display:inline-block;background:#eeeae3;padding:.1rem .4rem;border-radius:4px;font-size:.68rem;font-weight:600;letter-spacing:.04em;margin-right:.4rem}
+.tabs{display:flex;gap:0;margin-bottom:1.2rem;background:#fff;border-radius:8px;border:1px solid #ddd8d0;overflow:hidden}
+.tab{flex:1;padding:.55rem .5rem;cursor:pointer;font-size:.82rem;font-weight:600;color:#8888a0;border:none;background:none;font-family:inherit;text-align:center;transition:all .2s}
+.tab:hover{color:#555}.tab.on{color:#fff;background:#1a1a2e}
+.sem-tabs{display:flex;gap:.4rem;margin-bottom:1rem}
+.stab{padding:.35rem .7rem;border-radius:6px;cursor:pointer;font-size:.78rem;font-weight:600;border:1.5px solid #ddd8d0;background:#fff;color:#8888a0;font-family:inherit;transition:all .2s}
+.stab:hover{border-color:#888}.stab.on{background:#1a1a2e;color:#fff;border-color:#1a1a2e}
+.sg{margin-bottom:1.5rem}
+.sg h2{font-family:'Instrument Serif',Georgia,serif;font-size:1.2rem;font-weight:400;margin-bottom:.5rem;padding-bottom:.25rem;border-bottom:2px solid #ddd8d0}
+.sg h2 span{font-size:.75rem;color:#8888a0;font-family:'DM Sans',sans-serif;margin-left:.4rem}
+.bl{background:#fff;border-radius:10px;border:1px solid #ddd8d0;margin-bottom:.6rem;overflow:hidden}
+.bh{padding:.6rem 1rem;display:flex;align-items:center;gap:.6rem;border-bottom:1px solid rgba(0,0,0,.04)}
+.bn{width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;color:#fff;flex-shrink:0}
+.bt{font-weight:600;font-size:.85rem}.br{font-size:.68rem;color:#8888a0;margin-left:auto;white-space:nowrap}
+.cr{padding:.4rem 1rem;display:flex;align-items:flex-start;gap:.5rem;cursor:pointer;transition:background .15s;font-size:.83rem}
+.cr:hover{background:rgba(0,0,0,.02)}.cr.sl{background:rgba(39,174,96,.08)}
+.ck{width:17px;height:17px;border:2px solid #ddd8d0;border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;transition:all .2s}
+.cr.sl .ck{background:#27ae60;border-color:#27ae60;color:#fff}
+.ck svg{width:10px;height:10px;opacity:0;transition:opacity .2s}.cr.sl .ck svg{opacity:1}
+.cp{font-size:.73rem;color:#8888a0}
+.tfr{font-size:.6rem;background:#eee;padding:.05rem .2rem;border-radius:3px;color:#555;text-transform:uppercase;font-weight:600}
+.tlec{font-size:.6rem;background:#e8f4fd;padding:.05rem .2rem;border-radius:3px;color:#2980b9;font-weight:600}
+.tqs{font-size:.6rem;background:#f0e6ff;padding:.05rem .2rem;border-radius:3px;color:#8e44ad;font-weight:600}
+.lay{display:flex;gap:1.5rem;align-items:flex-start}
+.lm{flex:1;min-width:0}.ls{width:250px;flex-shrink:0;position:sticky;top:1rem}
+.sc{background:#fff;border-radius:10px;border:1px solid #ddd8d0;padding:1rem;margin-bottom:.8rem}
+.sc h3{font-size:.88rem;font-weight:600;margin-bottom:.5rem}
+.pi{display:flex;justify-content:space-between;padding:.25rem 0;font-size:.8rem;border-bottom:1px solid rgba(0,0,0,.04)}
+.pi:last-child{border-bottom:none}.pi .lb{color:#555568}.pi .vl{font-weight:600}
+.pi .vl.ok{color:#27ae60}.pi .vl.pt{color:#d4a017}
+.csc{margin-top:.8rem}.csc h4{font-size:.75rem;color:#8888a0;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.25rem}
+.ct{display:inline-block;background:#eeeae3;padding:.15rem .4rem;border-radius:4px;font-size:.7rem;margin:.12rem;cursor:pointer;border:1.5px solid transparent}
+.ct:hover{border-color:#ddd8d0}.ct.on{background:#2c3e50;color:#fff;border-color:#2c3e50}
+.slot-sel select{font-size:.7rem;padding:.15rem .25rem;border-radius:4px;border:1px solid #ddd8d0;font-family:inherit;width:100%;color:#555;margin-top:.2rem}
+.cal{display:grid;grid-template-columns:50px repeat(6,minmax(0,1fr));gap:1px;background:#ddd8d0;border-radius:10px;overflow:hidden;border:1px solid #ddd8d0}
+.cal-h{background:#1a1a2e;color:#fff;padding:.4rem .2rem;text-align:center;font-size:.72rem;font-weight:600}
+.cal-t{background:#f0ede8;padding:.3rem .2rem;text-align:right;font-size:.65rem;color:#8888a0;font-weight:500}
+.cal-c{background:#fff;padding:.2rem;min-height:50px;font-size:.68rem;overflow:hidden}
+.cv{padding:.2rem .3rem;border-radius:3px;margin-bottom:1px;color:#fff;font-size:.65rem;line-height:1.2}
+.cvn{font-weight:600;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.cvp{opacity:.75;font-size:.58rem}
+.conflict{outline:2px solid #c0392b;outline-offset:-1px}
+.fc-item{background:#fff;border-radius:8px;border:1px solid #ddd8d0;padding:.7rem .9rem;margin-bottom:.4rem;display:flex;justify-content:space-between;align-items:center}
+.fc-item h4{font-size:.85rem;font-weight:500}.fc-item .cp{margin:0}
+.footer{text-align:center;padding:1.5rem 1rem;font-size:.7rem;color:#8888a0;border-top:1px solid #ddd8d0;margin-top:2rem}
+.footer a{color:#c0392b;text-decoration:none}
+@media(max-width:768px){.lay{flex-direction:column-reverse}.ls{width:100%;position:static}.progs{grid-template-columns:1fr}.cal{grid-template-columns:40px repeat(6,1fr)}.sem-tabs{flex-wrap:wrap}}
+
+.tooltip{display:none;position:fixed;background:#1a1a2e;color:#fff;padding:.6rem .8rem;border-radius:8px;font-size:.78rem;max-width:320px;z-index:999;box-shadow:0 4px 16px rgba(0,0,0,.25);pointer-events:none;line-height:1.4}
+.tooltip .tn{font-weight:600;margin-bottom:.15rem}.tooltip .tp{opacity:.7;font-size:.7rem}
+</style></head><body>
+<div class="hero">
+<button class="bbtn" id="bb" style="display:none" onclick="goBack()">&#8592; Programs</button>
+<h1>PSIA Course Planner</h1>
+<p class="sub">Sciences Po Paris &#8212; Plan your curriculum (2025/26)</p>
+</div>
+<div class="wrap">
+<div id="pick"></div>
+<div id="plan" style="display:none">
+<div class="tabs" id="maintabs"></div>
+<div class="lay">
+<div class="lm">
+<div id="tv_courses"></div>
+<div id="tv_calendar" style="display:none"></div>
+<div id="tv_fc" style="display:none"></div>
+</div>
+<div class="ls">
+<div class="sc"><h3 id="pn">Progress</h3><div id="pi"></div>
+<div class="csc"><h4>Concentrations (1&#8211;2)</h4><div id="cta"></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">PSIA Course Planner &#8212; 2025/26 curriculum. Not affiliated with Sciences Po.<br>
+<a href="index_2024_25.html" style="margin-right:.5rem">View 2024/25 version</a> | Data from the <a href="https://www.sciencespo.fr/psia/sites/sciencespo.fr.psia/files/A5_Curriculum_PSIA_2026_planches.pdf" target="_blank">PSIA Curriculum PDF 2025/26</a>.</div>
+<script>
+var DATA = {"year": "2025-2026", "requirements": {"regular": {"coreCourses": 7, "concentrationCourses": 3, "quantSkills": 1, "grandOral": true, "hlm": true, "totalECTS": 120, "minValidated": 11}, "dualDegree": {"coreCourses": 5, "concentrationCourses": 3, "quantSkills": 1, "totalECTS": 60, "minValidated": 7}}, "programs": [{"id": "security", "name": "International Security", "shortName": "ISEC", "color": "#c0392b", "scientificAdvisor": "Camille Grand", "blocks": [{"id": "sec-b1", "name": "International Law and Security", "num": "1", "semester": "Fall", "year": 1, "rule": "pick1", "courses": [{"name": "Law of Armed Conflict", "professor": "Etienne Gouin, Camille Peron"}, {"name": "International Criminal Justice: genealogy, developments and current issues", "professor": "S\u00e9vane Garibian, Anne-Laure Chaumette"}, {"name": "Legal Metamorphosis of War", "professor": "Delphine Dogot"}, {"name": "Extraterritoriality and International Sanctions", "professor": "Ardavan Amir-Aslani"}, {"name": "Outer Space Law, Security & Diplomacy", "professor": "Scott Millwood"}, {"name": "Ethics of War", "professor": "Ariel Colonomos"}, {"name": "G\u00e9nocides et violences extr\u00eames", "professor": "Jacques Semelin", "language": "fr"}]}, {"id": "sec-b2a", "name": "War and Crises", "num": "2A", "semester": "Fall", "year": 1, "rule": "pick1from2Aor2B", "courses": [{"name": "Understanding The Use of Force in World Politics", "professor": "Ronald Hatto"}, {"name": "Strategy and Foresight", "professor": "Christophe Gu\u00e9, Bastian Dufilhol, Nicolas Minvielle"}, {"name": "Cybersecurity: operational challenges and international policies", "professor": "Matthieu Barthe, Adrien Gevaudan"}, {"name": "Climate change and security", "professor": "Ang\u00e9lique Palle"}, {"name": "America and the World: The transformation of U.S. foreign and defence policy", "professor": "Celia Belin, Giovanna De Maio"}, {"name": "Europe, Toward a Revolution in Strategic Affairs", "professor": "Camille Grand"}]}, {"id": "sec-b2b", "name": "Peace and Security", "num": "2B", "semester": "Fall", "year": 1, "rule": "pick1from2Aor2B", "courses": [{"name": "Fundamentals of International Security", "professor": "Olivier Schmitt"}, {"name": "Securitization at Work: Case studies across sectors", "professor": "Camilla Pagani"}, {"name": "Issues in Contemporary Conflict and Its Resolution", "professor": "Ilana Bet-El"}, {"name": "European Security and Defence Policy", "professor": "Antonio Missiroli"}, {"name": "Development and Peace: Thinking politically", "professor": "Juana de Catheu"}, {"name": "From War to Peace- and State-Building: a gendered perspective", "professor": "Judith Gardner"}]}, {"id": "sec-b3", "name": "Defense and Security Economics", "num": "3", "semester": "Spring", "year": 1, "rule": "pick1", "courses": [{"name": "Defense Economics", "professor": "Edward Christie, Cind Du Bois, Caroline Buts"}, {"name": "Economics of Conflict", "professor": "Mathieu Couttenier, Jean-Fran\u00e7ois Maystadt"}, {"name": "The Defense Market", "professor": "Renaud Bellais, Gueorgui Ianakiev"}, {"name": "Conventional Arms Markets and Trade", "professor": "Fouad El Khatib, Mohammed Khallouk"}, {"name": "Theoretical and experimental approaches to bargaining and conflict", "professor": "Santiago Sanchez-Pages"}, {"name": "Economie de la d\u00e9fense", "professor": "Patrice Huiban", "language": "fr"}]}, {"id": "sec-b4a", "name": "New Threats and Disruptive Technologies", "num": "4A", "semester": "Spring", "year": 1, "rule": "pick1from4Aor4B", "courses": [{"name": "War Studies", "professor": "Julien Theron"}, {"name": "The Use of Military Force", "professor": "Michel Yakovleff"}, {"name": "G\u00e9nocides et violences extr\u00eames", "professor": "Jacques Semelin", "language": "fr"}, {"name": "Hybrid Threats", "professor": "Nicolas de Pedro, Alejandro Romero"}, {"name": "Confronting a crisis", "professor": "David Chuter, Rodolphe Oberle, Guillaume Le Duc, J\u00e9r\u00f4me Spinoza"}, {"name": "The New Nuclear Order and Disorder", "professor": "Camille Grand, M\u00e9lanie Rosselet"}, {"name": "Anticipating Security Risks and Threats", "professor": "Eric Sangar"}]}, {"id": "sec-b4b", "name": "Global Security and Diplomacy", "num": "4B", "semester": "Spring", "year": 1, "rule": "pick1from4Aor4B", "courses": [{"name": "Governing Security in the XXIst Century", "professor": "Eric Sangar, Marjorie Vanbaelinghem"}, {"name": "From Peacekeeping to Peacebuilding", "professor": "Ronald Hatto"}, {"name": "Tyrrhenia NATO Exercise", "professor": "Michel Yakovleff"}, {"name": "Human Security", "professor": "Shahrbanou Tadjbakhsh"}, {"name": "Gestion des crises s\u00e9curitaires en Afrique", "professor": "Laurent de Saint Blaquat", "language": "fr"}]}, {"id": "sec-b5a", "name": "War and Crises Advanced", "num": "5A", "semester": "Spring", "year": 2, "rule": "pick1from5Aor5B", "courses": [{"name": "Understanding Today's Security Challenges", "professor": "Emmanuel de Dinechin, Laurent Bansept"}, {"name": "Exercice Coalition \u00e0 l'\u00e9cole de Guerre", "professor": "Michel Yakovleff", "language": "fr"}, {"name": "How to end a War", "professor": "Michel Yakovleff"}, {"name": "Navigating the Futures: Foresight", "professor": "M\u00e9lissa Levaillant, Antoine Maire"}]}, {"id": "sec-b5b", "name": "Peace and Development Advanced", "num": "5B", "semester": "Spring", "year": 2, "rule": "pick1from5Aor5B", "courses": [{"name": "Humanitarian Diplomacy and Negotiation", "professor": "Alain Lempereur, Michele Pekar"}, {"name": "Peace Mediation and Conflict Resolution", "professor": "Charles Tenenbaum"}, {"name": "Disarmament and Arms Control Law", "professor": "Stuart Maslen"}]}, {"id": "sec-b6a", "name": "New Threats Advanced", "num": "6A", "semester": "Spring", "year": 2, "rule": "pick1from6Aor6B", "courses": [{"name": "War! Perceptions and Politics of Conflict Reporting", "professor": "Thomas Lansner"}, {"name": "Terrorists, Kingpins and Cybercriminals", "professor": "Christina Schori Liang"}, {"name": "Understanding and Responding to Violent Extremism", "professor": "Shahrbanou Tadjbakhsh"}, {"name": "Victims Rights and Transitional Justice", "professor": "Rana Kharouf"}]}, {"id": "sec-b6b", "name": "Global Security and Diplomacy Advanced", "num": "6B", "semester": "Spring", "year": 2, "rule": "pick1from6Aor6B", "courses": [{"name": "WMD Counter-Proliferation", "professor": "Fouad El Khatib"}, {"name": "Principles of Wartime Diplomacy", "professor": "Dmytro Kuleba"}, {"name": "Critical Geopolitics", "professor": "Xavier Guillaume"}]}, {"id": "sec-quant", "name": "Quantitative Skills", "num": "QS", "semester": "Both", "year": 1, "rule": "pick1", "isQuant": true, "courses": [{"name": "Statistical Reasoning with STATA", "professor": "Fran\u00e7ois Briatte"}, {"name": "Data Science with R", "professor": "Kim Antunez"}]}]}, {"id": "governance", "name": "International Governance and Diplomacy", "shortName": "MIGD", "color": "#2c3e50", "scientificAdvisor": "Thierry Balzacq, Sigrid Kaag", "blocks": [{"id": "igd-b1", "name": "Policy Analysis for International Governance I", "num": "1", "semester": "Fall", "year": 1, "rule": "pick1", "courses": [{"name": "Thinking like a policy-maker", "professor": "Alvaro Artigas Pereira"}, {"name": "International Organizations and Public Policy", "professor": "Alice Iannantuoni"}, {"name": "An international comparative introduction to the practice of policy making", "professor": "Ignasi Guardans", "lecture": true}, {"name": "Global Financial Regulation", "professor": "Howard Davies"}, {"name": "Analysis of EU Foreign Policy", "professor": "Tom Delreux"}, {"name": "Designing and delivering foreign policy", "professor": "Benjamin Saoul"}, {"name": "Confronting Public Policy to Complexity", "professor": "Alvaro Artigas Pereira"}]}, {"id": "igd-b2", "name": "International Law", "num": "2", "semester": "Fall", "year": 1, "rule": "pick1", "courses": [{"name": "Public International Law", "professor": "Rosemary Ann Byrne", "lecture": true}, {"name": "Le droit international \u00e0 travers l'actualit\u00e9 juridique internationale", "professor": "Emmanuelle Tourme-Jouannet", "language": "fr"}, {"name": "International Trade Law & Policy and the WTO", "professor": "Stefania Bernabe, Jorge Castro"}, {"name": "International Crime and Punishment", "professor": "Stuart Maslen"}, {"name": "International Law and International Organizations", "professor": "Stuart Maslen"}, {"name": "Outer Space Law, Security, & Diplomacy", "professor": "Scott Millwood"}]}, {"id": "igd-b3", "name": "Fundamentals of Diplomacy", "num": "3", "semester": "Fall", "year": 1, "rule": "pick1", "courses": [{"name": "Navigating High-Stakes Negotiations", "professor": "Sigrid Kaag"}, {"name": "The Politics of Influence \u2013 Understanding Political Communication", "professor": "Silvana Koch-Mehrin"}, {"name": "Diplomatic Practices in the World", "professor": "Christian Lequesne"}, {"name": "Analyse de la politique \u00e9trang\u00e8re", "professor": "Fr\u00e9d\u00e9ric Ramel", "language": "fr"}, {"name": "Cultural diplomacy", "professor": "Pierre Buhler"}, {"name": "Grand Strategy in Diplomacy Past and Present", "professor": "Bruno Stagno Ugarte", "lecture": true}, {"name": "Today's Public Diplomacy", "professor": "Odette Tomescu-Hatto"}, {"name": "Geoeconomics and Diplomacy", "professor": "Victor Luiz Do Prado, Howard Davies, Paolo Guerrieri"}, {"name": "Introduction to Contemporary Geopolitics", "professor": "Vuk Jeremic"}, {"name": "Advanced introduction to IR & Foreign Policy Analysis", "professor": "Hugo Meijer"}, {"name": "Populism and the Crisis of Democracy", "professor": "Yascha Mounk"}]}, {"id": "igd-b4", "name": "Policy Analysis for International Governance II", "num": "4", "semester": "Spring", "year": 1, "rule": "pick1", "courses": [{"name": "Global Governance: Overcoming Fragmentation", "professor": "Olivier de Schutter"}, {"name": "Social Protection Systems in the Western World", "professor": "Nathalie Morel"}, {"name": "Emerging economies & Development strategies", "professor": "Alvaro Artigas Pereira"}, {"name": "Nuclear Weapons Policy in International Relations", "professor": "Clara Portela"}, {"name": "Emerging Technologies in Global Security", "professor": "Tobias Vestner"}, {"name": "Num\u00e9rique et IA: d\u00e9fis politiques et gouvernance internationale", "professor": "Julien Nocetti", "language": "fr"}, {"name": "Enhancing Human capital", "professor": "Fabrice Henard"}, {"name": "Health Systems Strengthening and Global Health", "professor": "Guillaume Dedet"}, {"name": "International Environmental Governance", "professor": "Oliver Brown"}, {"name": "Geopolitics and Global Governance of Sustainable Development", "professor": "Duccio Tenti, Erik Burckhardt"}]}, {"id": "igd-b5", "name": "Economics and Governance", "num": "5", "semester": "Spring", "year": 1, "rule": "pick1", "courses": [{"name": "Global Economics Governance", "professor": "J\u00e9r\u00f4me Sgard", "lecture": true}, {"name": "Economics and Globalization", "professor": "Giorgio Barba Navaretti", "lecture": true}, {"name": "International Political Economy", "professor": "Jean-Pierre Landau"}, {"name": "International Trade: Theory, Implications and Policy", "professor": "Michael Blanga-Gubbay"}, {"name": "Political Economy of Development and Foreign Aid", "professor": "Alice Iannantuoni"}, {"name": "International Economics in New Times", "professor": "Miroslav Beblavy"}]}, {"id": "igd-b6", "name": "Applied Diplomacy (Concentration)", "num": "6", "semester": "Spring", "year": 1, "rule": "pick1", "courses": [{"name": "Cultural Diplomacy Beyond the National interest", "professor": "Francesco Bandarin"}, {"name": "The Weaponization of Soft Power", "professor": "Pierre Buhler"}, {"name": "Art et relations internationales", "professor": "Fr\u00e9d\u00e9ric Ramel, Gr\u00e9gory Bonnefont", "language": "fr"}, {"name": "Science and Tech Diplomacy", "professor": "St\u00e9phanie Balme"}, {"name": "Diplomacy and Global Economy", "professor": "Paolo Guerrieri"}, {"name": "The Politics of Global Food Security", "professor": "Christopher Hegadorn"}, {"name": "Diplomatic engineering and political advising", "professor": "Jacques Audibert"}, {"name": "Strategy in Governmental Diplomacy", "professor": "Bruno Stagno Ugarte"}, {"name": "Securing Resources for Multilateral Organizations", "professor": "Golda El Khoury"}, {"name": "International sanctions in a Shifting Geopolitical Order", "professor": "Clara Portela"}, {"name": "Art of Peace: Mediation & Negotiation", "professor": "Arthur Boutellis, Anne Savey"}, {"name": "Peace Mediation & Conflict Resolution", "professor": "Charles Tenenbaum"}]}, {"id": "igd-b7", "name": "Policy Analysis III", "num": "7", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "Evaluation of Public Policies", "professor": "Cl\u00e9ment Lacouette-Fougere"}, {"name": "AI and the public interest: Ethics, regulation and society", "professor": "Silvana Koch-Mehrin"}, {"name": "Regional Governance in East Asia and the Asia-Pacific", "professor": "Gordon Friedrichs"}, {"name": "Comparative Education Policy", "professor": "Beatriz Pont"}, {"name": "The role of central banks", "professor": "Howard Davies"}, {"name": "Equality, discrimination, Affirmative Action", "professor": "Daniel Sabbagh"}, {"name": "Development Cooperation in a Transforming World", "professor": "Frederik Matthys"}, {"name": "The EU in a Fractured World", "professor": "Gustavo Martin Prada"}]}, {"id": "igd-b8", "name": "Strategy and Management", "num": "8", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "Understanding and Combatting Corruption", "professor": "Sean Hagan"}, {"name": "Human Centered Governance in Practice", "professor": "Disa Jironet"}, {"name": "Crisis Management", "professor": "Aur\u00e9lien Lambert, Julia d'Astorg"}, {"name": "Governance, Integrity and Risk Management", "professor": "Jeremie Kreitz"}, {"name": "Managing International Negotiations", "professor": "Jack Williams"}, {"name": "Management & Leadership in Development/Humanitarian Settings", "professor": "Genevi\u00e8ve Begkoyian"}, {"name": "Crafting the gameplan: Strategic Planning", "professor": "Oliver Brown"}, {"name": "From compliance to impact: Transforming CSR", "professor": "Maureen Ravily, Iris Levy"}]}, {"id": "igd-b9", "name": "Diplomacy and Foreign Policy", "num": "9", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "Managing Diplomatic Crises", "professor": "St\u00e9phane Romatet"}, {"name": "Principles of Wartime Diplomacy", "professor": "Dmytro Kuleba"}, {"name": "The EU as a Defence Actor", "professor": "Jo\u00e3o Cravinho"}, {"name": "European Diplomacy in Practice", "professor": "Nicu Popescu"}, {"name": "EU Foreign Policy and Geopolitical Competition", "professor": "Luigi Lonardo"}, {"name": "US Diplomacy and Foreign Policy since WWII", "professor": "Jorge Casta\u00f1eda"}, {"name": "Foreign Policy in Latin America", "professor": "Guillaume Long"}, {"name": "The Role of the EU in the Asia-Pacific", "professor": "Gunnar Wiegand"}, {"name": "China's Diplomacy & the Global South", "professor": "Alvaro Mendez"}, {"name": "Foreign Policies in the Middle East", "professor": "Mohamed-Ali Adraoui"}]}, {"id": "gov-quant", "name": "Quantitative Skills", "num": "QS", "semester": "Both", "year": 1, "rule": "pick1", "isQuant": true, "courses": [{"name": "Statistical Reasoning with STATA", "professor": "Fran\u00e7ois Briatte"}, {"name": "Data Science with R", "professor": "Kim Antunez"}]}]}, {"id": "economic", "name": "International Economic Policy", "shortName": "MIEP", "color": "#27ae60", "scientificAdvisor": "Thierry Mayer", "blocks": [{"id": "iep-b1", "name": "International Trade", "num": "1", "semester": "Fall", "year": 1, "rule": "mandatory", "courses": [{"name": "International Trade", "professor": "Thierry Mayer"}]}, {"id": "iep-b2", "name": "International Finance", "num": "2", "semester": "Fall", "year": 1, "rule": "pick1", "courses": [{"name": "The New Order in Global Economy and Finance", "professor": "Carlo Monticelli"}, {"name": "Geoeconomics and Diplomacy", "professor": "Victor Luiz Do Prado"}, {"name": "Trade Policy", "professor": "Antoine Bouet"}]}, {"id": "iep-b3", "name": "International Macroeconomics", "num": "3", "semester": "Spring", "year": 1, "rule": "mandatory", "courses": [{"name": "International Macroeconomics", "professor": "Thomas Alexis Grjebine"}]}, {"id": "iep-b4", "name": "Sustainable Economy", "num": "4", "semester": "Spring", "year": 1, "rule": "pick1", "courses": [{"name": "Climate Change Economics", "professor": "Fr\u00e9deric Reynes"}, {"name": "Global Economic Inequalities and Equitable Growth", "professor": "Laurent Simula"}, {"name": "Topics in International Macroeconomics and Finance", "professor": "Julia Schmidt"}]}, {"id": "iep-b5", "name": "International Finance and Trade", "num": "5", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "Managing Sovereign Debt", "professor": "Paola Subacchi, Jean-Pierre Landau"}, {"name": "The role of central banks", "professor": "Howard Davies"}]}, {"id": "iep-b6", "name": "Sustainable Economics and Macroeconomics", "num": "6", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "Introduction to Green Finance", "professor": "Jean-St\u00e9phane Mesonnier"}, {"name": "The Future of Money", "professor": "Jean-Pierre Landau, Marnix Armand"}]}, {"id": "eco-quant", "name": "Quantitative Skills", "num": "QS", "semester": "Both", "year": 1, "rule": "pick1", "isQuant": true, "courses": [{"name": "Statistical Reasoning with STATA", "professor": "Fran\u00e7ois Briatte"}, {"name": "Data Science with R", "professor": "Kim Antunez"}, {"name": "Applied Econometrics with Stata - Beginners", "professor": "Andrea Pop-Catalisan, Dilek Sevinc"}, {"name": "Applied Econometrics with Stata - Advanced", "professor": "Aviman Satpathy"}]}]}, {"id": "development", "name": "International Development", "shortName": "MIDV", "color": "#e67e22", "scientificAdvisor": "Justine Knebelmann", "blocks": [{"id": "dev-b1", "name": "Economics of International Development", "num": "1", "semester": "Fall", "year": 1, "rule": "pick1", "courses": [{"name": "Development Economics", "professor": "Vera Chiodi, Guillaume Sarrat de Tramezaigues"}, {"name": "Economics of Development", "professor": "J\u00e9r\u00f4me Sgard"}, {"name": "Identity, Norms and Development: an Economic Perspective", "professor": "V\u00e9ronique Gille"}]}, {"id": "dev-b2", "name": "Policies and Institutions of Development", "num": "2", "semester": "Fall", "year": 1, "rule": "pick1", "courses": [{"name": "Development Cooperation within International Relations", "professor": "Stefano Manservisi"}, {"name": "Development for Peace: Thinking Politically", "professor": "Juana de Catheu, Romain Galgani"}, {"name": "Gender and Development in Theory and Practice", "professor": "Maxime Forest"}, {"name": "State Institutions and Socio-economic Development", "professor": "Diane Zovighian, Ga\u00ebl Raballand"}, {"name": "New Trends in Development Cooperation", "professor": "Alice Iannantuoni"}, {"name": "Fundamentals of Global Health Policy", "professor": "Louis Pizarro"}]}, {"id": "dev-b3", "name": "Development Finance", "num": "3", "semester": "Spring", "year": 1, "rule": "pick1", "courses": [{"name": "Fiscal and Social Policies in Developing Countries", "professor": "Justine Knebelmann"}, {"name": "Sustainable Finance", "professor": "Concepcion Aisa"}, {"name": "Financing Development", "professor": "Ivan Zelenco"}]}, {"id": "dev-b4", "name": "Development Management & Evaluation", "num": "4", "semester": "Spring", "year": 1, "rule": "pick1", "courses": [{"name": "Approaches to Project Management and Inclusive Development", "professor": "Saskia Ravesloot, Rachel Brock"}, {"name": "Rethinking Partnerships for Greater Development Impact", "professor": "Sophie Le Mouel Picone"}, {"name": "Evaluating Development - The Fundamentals", "professor": "Helene Juillard"}, {"name": "Evaluating Human Capital Policies", "professor": "Quentin Daviot"}, {"name": "Impact Evaluation", "professor": "Thomas Escande"}]}, {"id": "dev-b5", "name": "Applied Economics and Finance", "num": "5", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "International Trade and Sustainable Development", "professor": "Olivier Cattaneo"}, {"name": "Financing Sustainable Development in the Global South", "professor": "Elise Dufief, Ben Katoka"}, {"name": "Country Development Strategies", "professor": "William Mako"}, {"name": "Advanced Policy Evaluation", "professor": "Jack Willis"}, {"name": "The International Political Economy of Offshore Financial Centers", "professor": "Ricardo Soares de Oliveira"}]}, {"id": "dev-b6", "name": "Advanced Topics of Development", "num": "6", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "Corruption and Anticorruption", "professor": "Elsa Foucraut, Diane Zovighian"}, {"name": "Global Poverty", "professor": "Olivier de Schutter"}, {"name": "Access to Energy in Developing Countries", "professor": "Philippe Copinschi, Alexandre Galicier"}, {"name": "Development Banking and Official Development Agencies", "professor": "Alvaro Artigas"}, {"name": "Unpacking Philanthropy for Development", "professor": "Priscilla Boiardi, Bathylle Missika"}]}, {"id": "dev-quant", "name": "Quantitative Skills", "num": "QS", "semester": "Both", "year": 1, "rule": "pick1", "isQuant": true, "courses": [{"name": "Statistical Reasoning with STATA", "professor": "Fran\u00e7ois Briatte"}, {"name": "Data Science with R", "professor": "Kim Antunez"}]}]}, {"id": "humanrights", "name": "Human Rights and Humanitarian Action", "shortName": "MHRHA", "color": "#8e44ad", "scientificAdvisor": "Antoine Bernard & Bruno Stagno Ugarte", "blocks": [{"id": "hr-b1", "name": "Human Rights Foundations I", "num": "1", "semester": "Fall", "year": 1, "rule": "mandatory", "courses": [{"name": "Introduction to International Human Rights Law and Humanitarian Principles", "professor": "William Schabas, Katharina Rall, Sylvain Aubry, Elodie Andrault"}]}, {"id": "hr-b2", "name": "Human Rights: Thematic Frameworks", "num": "2", "semester": "Fall", "year": 1, "rule": "pick1", "courses": [{"name": "Economic, Social, Cultural and Environmental Rights", "professor": "Sylvain Aubry, Katharina Rall, Marion Sandner"}, {"name": "International Humanitarian Law (IHL)", "professor": "Rana Kharouf"}, {"name": "Governmental Diplomacy and Non-Governmental Advocacy for HR", "professor": "Bruno Stagno Ugarte"}, {"name": "International Law and Protection of the Civilian Population", "professor": "Ghazal Sotoudeh"}]}, {"id": "hr-b3", "name": "Human Rights Foundations II", "num": "3", "semester": "Spring", "year": 1, "rule": "mandatory", "courses": [{"name": "Human Rights and Humanitarian Action: Actors and Mechanisms", "professor": "Antoine Bernard, William Schabas"}]}, {"id": "hr-b4a", "name": "Advocacy and Negotiation", "num": "4A", "semester": "Spring", "year": 1, "rule": "pick1from4", "courses": [{"name": "Advocacy: Philosophy and Practice", "professor": "Lex Paulson"}, {"name": "Introduction to Negotiation", "professor": "Tina Robiolle"}, {"name": "Documenting, Reporting and Campaigning on Human Rights", "professor": "Salvatore Sagues"}]}, {"id": "hr-b4b", "name": "Law and Security", "num": "4B", "semester": "Spring", "year": 1, "rule": "pick1from4", "courses": [{"name": "Women's Resistance against Violence", "professor": "Sacha Koulaeva, Tch\u00e9rina Jerolon"}, {"name": "International Law in Fragile States of the MENA region", "professor": "Alia Aoun"}, {"name": "Gender in Emergencies", "professor": "Isadora Quay"}, {"name": "Capstone: International Law in Action", "professor": "Omer Shatz"}, {"name": "Youth, Violence and Resistance in America", "professor": "Elena Butti"}]}, {"id": "hr-b4c", "name": "Dilemmas and Challenges", "num": "4C", "semester": "Spring", "year": 1, "rule": "pick1from4", "courses": [{"name": "Gender & Conflict: A HR Perspective", "professor": "Elisabeth Marteu"}, {"name": "Case Studies on HR Protection: UN Security Council", "professor": "Bruno Stagno Ugarte"}, {"name": "Introduction to Humanitarian Action", "professor": "Elodie Andrault"}, {"name": "International Aid and Global Health", "professor": "Serge Breysse, Camille Russo"}]}, {"id": "hr-b5", "name": "Politics and Human Security", "num": "5", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "HR Impact of Countering Terrorism", "professor": "Anne Charbord"}, {"name": "Management of Humanitarian Operations", "professor": "Yvan Conoir"}, {"name": "Mass Cultural Violations/Crimes in Int. Law", "professor": "Hirad Abtahi"}, {"name": "Humanitarian Action: Issues and Perspectives", "professor": "S\u00e9bastien Trives"}, {"name": "Victims' Rights, International Criminal Law", "professor": "Jeanne Sulzer"}, {"name": "International Law and Protection of Civilians, Displaced Persons", "professor": "Ghazal Sotoudeh"}]}, {"id": "hr-b6a", "name": "Advocacy and Negotiation Advanced", "num": "6A", "semester": "Spring", "year": 2, "rule": "pick1from6", "courses": [{"name": "Humanitarian Diplomacy and Negotiation", "professor": "Alain Lempereur, Michele Pekar"}, {"name": "Advocacy & Organizing: Building Power for Change", "professor": "Ana Babovic"}, {"name": "Strategic Nonviolent Action", "professor": "Felip Daza"}, {"name": "Art And Human Rights", "professor": "Fiana Gantheret"}]}, {"id": "hr-b6b", "name": "Law and Security Advanced", "num": "6B", "semester": "Spring", "year": 2, "rule": "pick1from6", "courses": [{"name": "Engaging Armed Groups on IHL Norms", "professor": "Stuart Maslen"}, {"name": "Reclaiming the Women, Peace & Security Agenda", "professor": "Mireia Cano Vinas"}, {"name": "Technology, Human Rights, Humanitarian Action", "professor": "Maria Gabriellsen Jumbert"}]}, {"id": "hr-b6c", "name": "Investigations and Project Management", "num": "6C", "semester": "Spring", "year": 2, "rule": "pick1from6", "courses": [{"name": "Investigate, Expose, Change", "professor": "Sacha Koulaeva"}, {"name": "Project Management and Evaluation of Humanitarian Action", "professor": "Christelle Eyraud, Marianne Viot"}, {"name": "NGO & Management", "professor": "Vincent Pradier"}, {"name": "Sexual & Gender-Based Violence in Conflict Zones", "professor": "Nazand Begikhani"}]}, {"id": "hum-quant", "name": "Quantitative Skills", "num": "QS", "semester": "Both", "year": 1, "rule": "pick1", "isQuant": true, "courses": [{"name": "Statistical Reasoning with STATA", "professor": "Fran\u00e7ois Briatte"}, {"name": "Data Science with R", "professor": "Kim Antunez"}]}]}, {"id": "environment", "name": "Environmental Policy", "shortName": "MENP", "color": "#16a085", "scientificAdvisor": "Shiv Someshwar", "blocks": [{"id": "env-b1", "name": "Environmental Economics", "num": "1", "semester": "Fall", "year": 1, "rule": "pick1", "courses": [{"name": "Environmental Economics: Policy, Damages and Distribution", "professor": "Katrin Millock", "lecture": true}, {"name": "Environmental and Resource Economics", "professor": "Louis Ga\u00ebtan Giraudet", "lecture": true}, {"name": "Applied Environmental and Ecological Macroeconomics", "professor": "Meriem Hamdi-Cherif, Benjamin Largier, Paul Malliet"}]}, {"id": "env-b2", "name": "Sciences and Policies", "num": "2", "semester": "Fall", "year": 1, "rule": "pick1", "courses": [{"name": "From Climate Sciences to Climate Intervention?", "professor": "Anni M\u00e4\u00e4tt\u00e4nen, Fran\u00e7ois Ravetta"}, {"name": "Major Oceanic Environmental Challenges", "professor": "Damien Cardinal, Sabrina Speich, Cedric Cotte"}, {"name": "Ecological Science and Nature Based Solutions", "professor": "S\u00e9bastien Barot"}, {"name": "Climate Geopolitics", "professor": "Fran\u00e7ois Gemenne"}, {"name": "Climate, Gender, Environmental Justice", "professor": "Susan Paulson"}, {"name": "Introduction aux principes du droit de l'environnement", "professor": "Luca D'Ambrosio", "language": "fr"}, {"name": "Climate change and security", "professor": "Ang\u00e9lique Palle"}, {"name": "Fundamentals of Global Health Policy", "professor": "Louis Pizarro"}]}, {"id": "env-b3", "name": "Climate", "num": "3", "semester": "Spring", "year": 1, "rule": "pick1", "courses": [{"name": "Climate Geopolitics", "professor": "Fran\u00e7ois Gemenne"}, {"name": "Adaptation to Climate Change in SIDS", "professor": "Carola Kloeck, Ellen Ledger"}, {"name": "Critical Political Ecology of Desalinisation", "professor": "Isabel Ruck"}, {"name": "Global Warming: Identification and Mitigation", "professor": "Yamina Saheb"}, {"name": "Interlinkages of Biodiversity and Climate Change", "professor": "Diana Mangalagiu"}]}, {"id": "env-b4", "name": "Governance", "num": "4", "semester": "Spring", "year": 1, "rule": "pick1", "courses": [{"name": "Th\u00e9ories et politiques de la d\u00e9croissance", "professor": "Luc Semal", "language": "fr"}, {"name": "Ocean Governance and Marine Policy", "professor": "Glen Wright, Klaudija Cremers"}, {"name": "Global Water Governance", "professor": "Xavier Leflaive, Anna Dupont, Virginie Dumoulin"}, {"name": "Tackling Climate Negotiations", "professor": "Agostino Inguscio, Duccio Tenti, Silvia Anna Ainio"}, {"name": "Geopolitics and Global Governance of Sustainable Development", "professor": "Duccio Tenti, Erik Burckhardt"}]}, {"id": "env-b5", "name": "Environmental Management", "num": "5", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "Sustainable Transport", "professor": "Michel Noussan"}, {"name": "Climate Adaptation: from concepts to collective action", "professor": "Christophe Buffet, Catherine Simonet, Melody Braun"}, {"name": "Soils Matter", "professor": "Jean-Luc Chotte"}, {"name": "Environmental and Climate Litigation", "professor": "Marta Torre Schaub"}, {"name": "Addressing Global Plastic Pollution", "professor": "Nathalie Gontard"}]}, {"id": "env-b6", "name": "Sustainable Finance", "num": "6", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "Financing Water for Sustainable Development", "professor": "Benjamin Gestin, Xavier Leflaive"}, {"name": "Financing Environmental Projects", "professor": "Pierre Dechamps"}, {"name": "Finance and Nature", "professor": "Camille Maclet, Marine de Bazelaire de Rupierre"}, {"name": "Urban Climate Finance", "professor": "Priscilla Negreiros, Emmanuelle Nasse Bridier"}]}, {"id": "env-quant", "name": "Quantitative Skills", "num": "QS", "semester": "Both", "year": 1, "rule": "pick1", "isQuant": true, "courses": [{"name": "Statistical Reasoning with STATA", "professor": "Fran\u00e7ois Briatte"}, {"name": "Data Science with R", "professor": "Kim Antunez"}, {"name": "Initiation to the Carbon Suite", "professor": "Constance Laloye, Floriane Ortega, Nathan Schwaar-Leblanc"}, {"name": "Modeling in Environmental Policy", "professor": "Emmanuel Dormy"}]}]}, {"id": "energy", "name": "International Energy Transitions", "shortName": "MIET", "color": "#d35400", "scientificAdvisor": "Michal Meidan, Catharina Sikow-Magny", "blocks": [{"id": "iet-b1", "name": "Dilemmas of Energy Transitions", "num": "1", "semester": "Fall", "year": 1, "rule": "mandatory", "courses": [{"name": "Dilemmas of Energy Transitions", "professor": "Michal Meidan, Giacomo Luciani"}]}, {"id": "iet-b2", "name": "Energy Economics", "num": "2", "semester": "Fall", "year": 1, "rule": "mandatory", "courses": [{"name": "Energy Economics", "professor": "Daniel Camos, Anna Creti, Edouard Civel"}]}, {"id": "iet-b3", "name": "Energy Markets", "num": "3", "semester": "Spring", "year": 1, "rule": "mandatory", "courses": [{"name": "Energy Markets", "professor": "Philippe Vassilopoulos, Gergely Molnar, Joel Couse"}]}, {"id": "iet-b4", "name": "Energy Governance", "num": "4", "semester": "Spring", "year": 1, "rule": "pick1", "courses": [{"name": "Nuclear Energy Fundamentals", "professor": "Val\u00e9rie Faudon, Frank Carre"}, {"name": "Energy Industry: Business, Strategy and Finance", "professor": "Arash Farnoosh, Rapha\u00ebl Ventre"}, {"name": "System Integration of Renewable Electricity", "professor": "Arthur Henriot, Elsa Merckel"}]}, {"id": "iet-b5", "name": "Energy Geopolitics", "num": "5", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "Energy Landscape Analysis", "professor": "Thierry Bros"}, {"name": "Energy Security", "professor": "Anne-Sophie Corbeau"}, {"name": "The Geopolitics of Decarbonization", "professor": "Thibaut Voita"}]}, {"id": "iet-b6", "name": "Tools and Technologies for Energy Transitions", "num": "6", "semester": "Spring", "year": 2, "rule": "pick1", "courses": [{"name": "Electricity Market Design", "professor": "Timon Dubbeling"}, {"name": "Understanding the Hydrogen Value Chain", "professor": "Johan Dreyer"}, {"name": "Designing Energy Policy in Europe", "professor": "Catharina Sikow-Magny"}, {"name": "International Natural Gas Markets", "professor": "Coby Van der Linde, Luca Franza, James Henderson"}]}, {"id": "ene-quant", "name": "Quantitative Skills", "num": "QS", "semester": "Both", "year": 1, "rule": "pick1", "isQuant": true, "courses": [{"name": "Statistical Reasoning with STATA", "professor": "Fran\u00e7ois Briatte"}, {"name": "Data Science with R", "professor": "Kim Antunez"}, {"name": "Introduction to Energy Modelling Fundamentals", "professor": "Fran\u00e7ois Cattier, Marco Baroni, Erica Ramirez"}, {"name": "Introduction to Energy Modelling (Advanced)", "professor": "Fran\u00e7ois Cattier, Marco Baroni"}]}]}, {"id": "technology", "name": "Technology and Global Affairs", "shortName": "MTGA", "color": "#2980b9", "scientificAdvisor": "Ignasi Guardans", "blocks": [{"id": "tga-b0", "name": "Intensive Pre-Semester Bootcamp", "num": "0", "semester": "Fall", "year": 1, "rule": "mandatory", "courses": [{"name": "Intensive Pre-Semester Bootcamp", "professor": "Sebastien Corniglion"}]}, {"id": "tga-b1", "name": "Fundamentals of Technology", "num": "1", "semester": "Fall", "year": 1, "rule": "mandatory", "courses": [{"name": "Fundamentals of Technology and its Societal Impact", "professor": "Alex Kindelciani"}]}, {"id": "tga-b2", "name": "Technology and Citizenship", "num": "2", "semester": "Fall", "year": 1, "rule": "mandatory", "courses": [{"name": "Political Participation and Citizenship in the Digital Age", "professor": "Caterina Froio"}]}, {"id": "tga-b3", "name": "Technology and Global Prosperity 1/2", "num": "3", "semester": "Spring", "year": 1, "rule": "mandatory", "courses": [{"name": "Governing the Digital Economy", "professor": "Beatriz Kira"}]}, {"id": "tga-b4", "name": "Technology and Global Prosperity 2/2", "num": "4", "semester": "Spring", "year": 1, "rule": "mandatory", "courses": [{"name": "Technology for Global Challenges", "professor": "Emmanuel Letouze"}]}, {"id": "tec-quant", "name": "Quantitative Skills", "num": "QS", "semester": "Both", "year": 1, "rule": "pick1", "isQuant": true, "courses": [{"name": "Statistical Reasoning with STATA", "professor": "Fran\u00e7ois Briatte"}, {"name": "Data Science with R", "professor": "Kim Antunez"}, {"name": "Programming, Databases, and ML Foundations for Decision-Makers", "professor": "Hanna Abi Akl, Sebastien Corniglion"}, {"name": "Cloud computing 101", "professor": "Trishala Suresh"}]}]}], "concentrations": {"regional": ["African Studies", "Asian Studies", "European Studies", "The Americas", "Middle Eastern Studies"], "thematic": ["Agriculture and Food", "Diplomacy", "Environment and Sustainability", "Gender Studies", "Global Economy", "Global Health", "Global Risks", "Human Rights", "Intelligence Studies", "Methods", "Media and Writing", "Migration", "Project Management"]}, "concentrationCourses": {"African Studies": {"fall": [{"name": "Gestion des crises s\u00e9curitaires en Afrique", "professor": "Laurent de Saint Blaquat", "language": "fr"}, {"name": "Development for Peace: Thinking Politically", "professor": "Juana de Catheu, Romain Galgani"}, {"name": "Fundamentals of Global Health Policy", "professor": "Louis Pizarro"}], "spring": [{"name": "Access to Energy in Developing Countries", "professor": "Philippe Copinschi, Alexandre Galicier"}, {"name": "Country Development Strategies", "professor": "William Mako"}, {"name": "From War to Peace- and State-Building", "professor": "Judith Gardner"}]}, "Asian Studies": {"fall": [{"name": "Introduction to Contemporary Geopolitics", "professor": "Vuk Jeremic"}, {"name": "Advanced introduction to IR & Foreign Policy Analysis", "professor": "Hugo Meijer"}], "spring": [{"name": "The Role of the EU in the Asia-Pacific", "professor": "Gunnar Wiegand"}, {"name": "China's Diplomacy & the Global South", "professor": "Alvaro Mendez"}, {"name": "Regional Governance in East Asia and the Asia-Pacific", "professor": "Gordon Friedrichs"}]}, "European Studies": {"fall": [{"name": "Analysis of EU Foreign Policy", "professor": "Tom Delreux"}, {"name": "European Security and Defence Policy", "professor": "Antonio Missiroli"}, {"name": "Europe, Toward a Revolution in Strategic Affairs", "professor": "Camille Grand"}, {"name": "Economics and Globalization", "professor": "Giorgio Barba Navaretti"}], "spring": [{"name": "EU Foreign Policy and Geopolitical Competition", "professor": "Luigi Lonardo"}, {"name": "The EU in a Fractured World", "professor": "Gustavo Martin Prada"}, {"name": "The EU as a Defence Actor", "professor": "Jo\u00e3o Cravinho"}, {"name": "European Diplomacy in Practice", "professor": "Nicu Popescu"}, {"name": "Designing Energy Policy in Europe", "professor": "Catharina Sikow-Magny"}]}, "The Americas": {"fall": [{"name": "Populism and the Crisis of Democracy", "professor": "Yascha Mounk"}, {"name": "America and the World", "professor": "Celia Belin, Giovanna De Maio"}], "spring": [{"name": "Foreign Policy in Latin America", "professor": "Guillaume Long"}, {"name": "US Diplomacy and Foreign Policy since WWII", "professor": "Jorge Casta\u00f1eda"}, {"name": "Youth, Violence and Resistance in America", "professor": "Elena Butti"}]}, "Middle Eastern Studies": {"fall": [{"name": "Introduction to Contemporary Geopolitics", "professor": "Vuk Jeremic"}], "spring": [{"name": "Foreign Policies in the Middle East", "professor": "Mohamed-Ali Adraoui"}, {"name": "International Law in Fragile States (MENA)", "professor": "Alia Aoun"}]}, "Agriculture and Food": {"fall": [{"name": "Agriculture and Food in the Global Agenda", "professor": "Pierre Marie Aubert"}], "spring": [{"name": "The Politics of Global Food Security", "professor": "Christopher Hegadorn"}, {"name": "Global Poverty", "professor": "Olivier de Schutter"}]}, "Diplomacy": {"fall": [{"name": "Diplomatic Practices in the World", "professor": "Christian Lequesne"}, {"name": "Analyse de la politique \u00e9trang\u00e8re", "professor": "Fr\u00e9d\u00e9ric Ramel", "language": "fr"}, {"name": "Grand Strategy in Diplomacy Past and Present", "professor": "Bruno Stagno Ugarte"}, {"name": "Today's Public Diplomacy", "professor": "Odette Tomescu-Hatto"}, {"name": "Geoeconomics and Diplomacy", "professor": "Victor Luiz Do Prado, Howard Davies, Paolo Guerrieri"}, {"name": "Navigating High-Stakes Negotiations", "professor": "Sigrid Kaag"}, {"name": "The Politics of Influence", "professor": "Silvana Koch-Mehrin"}], "spring": [{"name": "Art of Peace: Mediation & Negotiation", "professor": "Arthur Boutellis, Anne Savey"}, {"name": "Cultural Diplomacy Beyond the National Interest", "professor": "Francesco Bandarin"}, {"name": "Science and Tech Diplomacy", "professor": "St\u00e9phanie Balme"}, {"name": "Strategy in Governmental Diplomacy", "professor": "Bruno Stagno Ugarte"}, {"name": "Diplomatic engineering and political advising", "professor": "Jacques Audibert"}, {"name": "Securing Resources for Multilateral Organizations", "professor": "Golda El Khoury"}, {"name": "Managing Diplomatic Crises", "professor": "St\u00e9phane Romatet"}, {"name": "Principles of Wartime Diplomacy", "professor": "Dmytro Kuleba"}]}, "Environment and Sustainability": {"fall": [{"name": "Environmental Economics", "professor": "Katrin Millock"}, {"name": "Climate Geopolitics", "professor": "Fran\u00e7ois Gemenne"}, {"name": "Climate, Gender, Environmental Justice", "professor": "Susan Paulson"}, {"name": "Environmental and Resource Economics", "professor": "Louis Ga\u00ebtan Giraudet"}, {"name": "Climate change and security", "professor": "Ang\u00e9lique Palle"}], "spring": [{"name": "Tackling Climate Negotiations", "professor": "Agostino Inguscio, Duccio Tenti"}, {"name": "Geopolitics and Global Governance of Sustainable Development", "professor": "Duccio Tenti, Erik Burckhardt"}, {"name": "International Environmental Governance", "professor": "Oliver Brown"}, {"name": "Environmental and Climate Litigation", "professor": "Marta Torre Schaub"}, {"name": "Addressing Global Plastic Pollution", "professor": "Nathalie Gontard"}]}, "Gender Studies": {"fall": [{"name": "Gender and Development in Theory and Practice", "professor": "Maxime Forest"}, {"name": "Gender and Human Rights", "professor": "Elisabeth Marteu"}, {"name": "Climate, Gender, Environmental Justice", "professor": "Susan Paulson"}], "spring": [{"name": "Women's Resistance against Violence", "professor": "Sacha Koulaeva, Tch\u00e9rina Jerolon"}, {"name": "Gender & Conflict: A HR Perspective", "professor": "Elisabeth Marteu"}, {"name": "Gender in Emergencies", "professor": "Isadora Quay"}, {"name": "Reclaiming the Women, Peace & Security Agenda", "professor": "Mireia Cano Vinas"}, {"name": "From War to Peace- and State-Building: a gendered perspective", "professor": "Judith Gardner"}]}, "Global Economy": {"fall": [{"name": "Global Economics Governance", "professor": "J\u00e9r\u00f4me Sgard"}, {"name": "Global Financial Regulation", "professor": "Howard Davies"}, {"name": "International Political Economy", "professor": "Jean-Pierre Landau"}, {"name": "Economics and Globalization", "professor": "Giorgio Barba Navaretti"}, {"name": "International Trade", "professor": "Thierry Mayer"}], "spring": [{"name": "Managing Sovereign Debt", "professor": "Paola Subacchi, Jean-Pierre Landau"}, {"name": "The role of central banks", "professor": "Howard Davies"}, {"name": "Introduction to Green Finance", "professor": "Jean-St\u00e9phane Mesonnier"}, {"name": "The Future of Money", "professor": "Jean-Pierre Landau, Marnix Armand"}, {"name": "Diplomacy and Global Economy", "professor": "Paolo Guerrieri"}, {"name": "International Economics in New Times", "professor": "Miroslav Beblavy"}]}, "Global Risks": {"fall": [{"name": "Strategy and Foresight", "professor": "Christophe Gu\u00e9, Bastian Dufilhol, Nicolas Minvielle"}, {"name": "Cybersecurity: operational challenges", "professor": "Matthieu Barthe, Adrien Gevaudan"}, {"name": "Fundamentals of International Security", "professor": "Olivier Schmitt"}], "spring": [{"name": "Hybrid Threats", "professor": "Nicolas de Pedro, Alejandro Romero"}, {"name": "WMD Counter-Proliferation", "professor": "Fouad El Khatib"}, {"name": "The New Nuclear Order and Disorder", "professor": "Camille Grand, M\u00e9lanie Rosselet"}, {"name": "Anticipating Security Risks and Threats", "professor": "Eric Sangar"}, {"name": "Understanding and Responding to Violent Extremism", "professor": "Shahrbanou Tadjbakhsh"}]}, "Human Rights": {"fall": [{"name": "Introduction to International Human Rights Law", "professor": "William Schabas et al."}, {"name": "Economic, Social, Cultural and Environmental Rights", "professor": "Sylvain Aubry, Katharina Rall, Marion Sandner"}, {"name": "Governmental Diplomacy and Non-Governmental Advocacy for HR", "professor": "Bruno Stagno Ugarte"}, {"name": "International Law and Protection of the Civilian Population", "professor": "Ghazal Sotoudeh"}], "spring": [{"name": "Advocacy: Philosophy and Practice", "professor": "Lex Paulson"}, {"name": "Case Studies on HR Protection: UN Security Council", "professor": "Bruno Stagno Ugarte"}, {"name": "Victims' Rights, International Criminal Law", "professor": "Jeanne Sulzer"}, {"name": "Humanitarian Diplomacy and Negotiation", "professor": "Alain Lempereur, Michele Pekar"}]}, "Intelligence Studies": {"fall": [{"name": "Cybersecurity: operational challenges", "professor": "Matthieu Barthe, Adrien Gevaudan"}, {"name": "Strategy and Foresight", "professor": "Christophe Gu\u00e9 et al."}], "spring": [{"name": "Navigating the Futures: Foresight", "professor": "M\u00e9lissa Levaillant, Antoine Maire"}, {"name": "Terrorists, Kingpins and Cybercriminals", "professor": "Christina Schori Liang"}]}, "Methods": {"fall": [{"name": "Statistical Reasoning with STATA", "professor": "Fran\u00e7ois Briatte"}, {"name": "Data Science with R", "professor": "Kim Antunez"}], "spring": [{"name": "Applied Econometrics with Stata - Beginners", "professor": "Andrea Pop-Catalisan, Dilek Sevinc"}, {"name": "Applied Econometrics with Stata - Advanced", "professor": "Aviman Satpathy"}, {"name": "Impact Evaluation", "professor": "Thomas Escande"}, {"name": "Advanced Policy Evaluation", "professor": "Jack Willis"}]}, "Migration": {"spring": [{"name": "Youth, Violence and Resistance in America", "professor": "Elena Butti"}, {"name": "Human Security", "professor": "Shahrbanou Tadjbakhsh"}]}, "Project Management": {"spring": [{"name": "Approaches to Project Management", "professor": "Saskia Ravesloot, Rachel Brock"}, {"name": "Project Management and Evaluation of Humanitarian Action", "professor": "Christelle Eyraud, Marianne Viot"}, {"name": "NGO & Management", "professor": "Vincent Pradier"}, {"name": "Crafting the gameplan: Strategic Planning", "professor": "Oliver Brown"}, {"name": "Rethinking Partnerships for Greater Development Impact", "professor": "Sophie Le Mouel Picone"}]}}, "formationCommune": [{"name": "History of the Global Economy", "professor": "Kevin O'Rourke", "semester": "Fall", "timeslot": "Mon 10:15-12:15", "type": "Approfondissement"}, {"name": "La plan\u00e8te Terre, une plan\u00e8te habitable", "professor": "Marc Chaussidon, J\u00e9r\u00f4me Gaillardet", "semester": "Fall", "timeslot": "Mon 10:15-12:15", "language": "fr"}, {"name": "Des controverses contemporaines sur l'application du principe d'\u00e9galit\u00e9", "professor": "R\u00e9jane S\u00e9nac", "semester": "Fall", "timeslot": "Mon 10:15-12:15", "language": "fr", "type": "Approfondissement"}, {"name": "Democracy in the Age of Populism", "professor": "Yascha Mounk", "semester": "Fall", "timeslot": "Mon 10:15-12:15"}, {"name": "The Economics of Poverty", "professor": "Jack Willis", "semester": "Fall", "timeslot": "Mon 17:00-19:00", "type": "Approfondissement"}, {"name": "D\u00e9mocratie, philanthropie et influence", "professor": "Julia Cag\u00e9", "semester": "Fall", "timeslot": "Tue 10:15-12:15", "language": "fr"}, {"name": "Democracy in Europe - Backsliding and competition", "professor": "Jan Rovny, Ronja Sczepanski", "semester": "Fall", "timeslot": "Tue 10:15-12:15"}, {"name": "The Limits of Political Analysis", "professor": "Colin Hay", "semester": "Fall", "timeslot": "Tue 10:15-12:15", "type": "Approfondissement"}, {"name": "Law and Economics: History, Theory and Critique", "professor": "Dina Waked", "semester": "Fall", "timeslot": "Tue 10:15-12:15", "type": "Approfondissement"}, {"name": "La vie sociale des donn\u00e9es", "professor": "Jean-Philippe Cointet, Olivier Martin", "semester": "Fall", "timeslot": "Tue 10:15-12:15", "language": "fr"}, {"name": "Figures et trajectoires du constitutionnalisme", "professor": "Guillaume Tusseau", "semester": "Fall", "timeslot": "Tue 14:45-16:45", "language": "fr", "type": "Approfondissement"}, {"name": "State, Organized Crime and the Mafia", "professor": "Federico Varese", "semester": "Fall", "timeslot": "Tue 14:45-16:45", "type": "Approfondissement"}, {"name": "T\u00e9moigner des violences de masse, \u00e9crire les g\u00e9nocides", "professor": "Fr\u00e9d\u00e9rique Leichter-Flack", "semester": "Fall", "timeslot": "Tue 14:45-16:45", "language": "fr"}, {"name": "Education Policy: Global Issues and Possibility", "professor": "Lucrecia Santibanez", "semester": "Fall", "timeslot": "Tue 14:45-16:45"}, {"name": "Citoyennet\u00e9, violence et politique en Afrique", "professor": "Richard Ban\u00e9gas", "semester": "Fall", "timeslot": "Tue 14:45-16:45", "language": "fr", "type": "Approfondissement"}, {"name": "Geopolitics of migrations", "professor": "Thomas Lacroix", "semester": "Fall", "timeslot": "Tue 14:45-16:45"}, {"name": "Art et soci\u00e9t\u00e9", "professor": "Pierre Fran\u00e7ois", "semester": "Fall", "timeslot": "Wed 12:30-14:30", "language": "fr"}, {"name": "Classe, genre, race : in\u00e9galit\u00e9s et intersections", "professor": "\u00c9milie Biland-Curinier", "semester": "Fall", "timeslot": "Wed 12:30-14:30", "language": "fr"}, {"name": "Anthropologie des catastrophes", "professor": "Sandrine Revet, Ma\u00eblle Calandra", "semester": "Fall", "timeslot": "Wed 12:30-14:30", "language": "fr"}, {"name": "The International Politics of Africa", "professor": "Ricardo Soares de Oliveira", "semester": "Fall", "timeslot": "Wed 12:30-14:30"}, {"name": "History of Capitalism in the United States", "professor": "Jonathan Levy", "semester": "Fall", "timeslot": "Wed 12:30-14:30"}, {"name": "Global Security Law and New Technologies", "professor": "Rebecca Mignot-Mahdavi", "semester": "Fall", "timeslot": "Thu 8:00-10:00", "type": "Approfondissement"}, {"name": "Gender and the Law: Convergences and Divergences in Latin America", "professor": "Helena Alviar", "semester": "Fall", "timeslot": "Thu 8:00-10:00"}, {"name": "Qu'est-ce que consentir ?", "professor": "Fr\u00e9d\u00e9ric Gros", "semester": "Fall", "timeslot": "Fri 14:45-16:45", "language": "fr"}, {"name": "Sociologie des organisations", "professor": "Henri Bergeron, Patrick Castel", "semester": "Spring", "timeslot": "Mon 10:15-12:15", "language": "fr"}, {"name": "The Economics of Discrimination", "professor": "Claire Montialoux", "semester": "Spring", "type": "Approfondissement"}, {"name": "From Non Alignment to 'Plurilateralism': India's Foreign Policy", "professor": "Christophe Jaffrelot", "semester": "Spring"}, {"name": "Le droit face \u00e0 l'urgence \u00e9cologique", "professor": "Laurent Neyret", "semester": "Spring", "language": "fr"}, {"name": "Recompositions politiques du Maghreb et du Moyen-Orient contemporains", "professor": "Laurent Bonnefoy", "semester": "Spring", "timeslot": "Tue 10:15-12:15", "language": "fr"}, {"name": "Global Inequality and Sustainability", "professor": "Lucas Chancel", "semester": "Spring"}, {"name": "La Biodiversit\u00e9 : d\u00e9finition, d\u00e9clin et solutions", "professor": "Philippe Grandcolas", "semester": "Spring", "language": "fr"}, {"name": "Digital and AI-related challenges at the crossroads of Culture, Economics and Politics", "professor": "Carlo Santagiustina", "semester": "Spring"}, {"name": "Comprendre la 'raison d'\u00c9tat' pour comprendre l'\u00c9tat", "professor": "Dominique Reyni\u00e9", "semester": "Spring", "language": "fr"}, {"name": "Ocean and the Earth Climate", "professor": "Sabrina Speich, Laurent Bopp", "semester": "Spring", "timeslot": "Tue 14:45-16:45"}, {"name": "Les dynamiques du fait religieux dans le monde contemporain", "professor": "Alain Dieckhoff, St\u00e9phane Lacroix", "semester": "Spring", "type": "Approfondissement", "language": "fr"}, {"name": "Religion and Populism", "professor": "Nadia Marzouki", "semester": "Spring", "type": "Approfondissement"}, {"name": "Experimentation in the social sciences", "professor": "Martin Aranguren", "semester": "Spring", "type": "Approfondissement"}, {"name": "Introduction \u00e0 l'histoire de l'art, 19e-21e si\u00e8cles", "professor": "Laurence Bertrand Dorl\u00e9ac", "semester": "Spring", "timeslot": "Wed 10:15-12:15", "language": "fr"}, {"name": "\u00c9pid\u00e9mies, pouvoirs et soci\u00e9t\u00e9s", "professor": "\u00c9tienne Nouguez", "semester": "Spring", "language": "fr"}, {"name": "Gender, Economics and Societies", "professor": "H\u00e9l\u00e8ne P\u00e9rivier", "semester": "Spring"}, {"name": "The Work of Rivers: A History of the Global Water Crisis", "professor": "Giacomo Parrinello", "semester": "Spring"}, {"name": "Comprendre et contenir la guerre 'totale' au 21\u00e8me si\u00e8cle", "professor": "Beno\u00eet P\u00e9lopidas, Fr\u00e9d\u00e9ric Ramel", "semester": "Spring", "type": "Approfondissement", "language": "fr"}, {"name": "Philosophies of Worldmaking", "professor": "Jean D'Aspremont", "semester": "Spring", "type": "Approfondissement"}, {"name": "The United States in the World: U.S. Foreign Policy", "professor": "Mario Del Pero", "semester": "Spring", "timeslot": "Thu 8:00-10:00"}, {"name": "Social Inequality across the Life Course", "professor": "Bastian Betthaeuser", "semester": "Spring", "timeslot": "Thu 8:00-10:00"}, {"name": "Democracy, parties and elections in Europe", "professor": "Emiliano Grossman", "semester": "Spring", "timeslot": "Fri 14:45-16:45"}, {"name": "Chinese Political Culture through History", "professor": "Pierre Fuller", "semester": "Spring", "timeslot": "Fri 14:45-16:45", "type": "Approfondissement"}], "languageCourses": [{"name": "Arabic", "levels": ["A1", "A2", "B1", "B2", "C1"]}, {"name": "Chinese", "levels": ["A1", "A2", "B1", "B2", "C1"]}, {"name": "English", "levels": ["B2", "C1", "C2"]}, {"name": "French as a Foreign Language (FLE)", "levels": ["A1", "A2", "B1", "B2", "C1", "C2"]}, {"name": "French Sign Language (LSF)", "levels": ["A1", "A2"]}, {"name": "German", "levels": ["A1", "A2", "B1", "B2", "C1"]}, {"name": "Hebrew", "levels": ["A1", "A2", "B1"]}, {"name": "Italian", "levels": ["A1", "A2", "B1", "B2", "C1"]}, {"name": "Japanese", "levels": ["A1", "A2", "B1", "B2"]}, {"name": "Portuguese", "levels": ["A1", "A2", "B1", "B2"]}, {"name": "Russian", "levels": ["A1", "A2", "B1", "B2", "C1"]}, {"name": "Spanish", "levels": ["A1", "A2", "B1", "B2", "C1", "C2"]}]};
+</script>
+<script>
+
+var SLOTS = ["Mon 8:00-10:00", "Mon 10:15-12:15", "Mon 12:30-14:30", "Mon 14:45-16:45", "Mon 17:00-19:00", "Mon 19:15-21:15", "Tue 8:00-10:00", "Tue 10:15-12:15", "Tue 12:30-14:30", "Tue 14:45-16:45", "Tue 17:00-19:00", "Tue 19:15-21:15", "Wed 8:00-10:00", "Wed 10:15-12:15", "Wed 12:30-14:30", "Wed 14:45-16:45", "Wed 17:00-19:00", "Wed 19:15-21:15", "Thu 8:00-10:00", "Thu 10:15-12:15", "Thu 12:30-14:30", "Thu 14:45-16:45", "Thu 17:00-19:00", "Thu 19:15-21:15", "Fri 8:00-10:00", "Fri 10:15-12:15", "Fri 12:30-14:30", "Fri 14:45-16:45", "Fri 17:00-19:00", "Fri 19:15-21:15", "Sat 8:00-10:00", "Sat 10:15-12:15", "Sat 12:30-14:30", "Sat 14:45-16:45", "Sat 17:00-19:00", "Sat 19:15-21:15"];
+var DAYS = ['Mon','Tue','Wed','Thu','Fri','Sat'];
+var TIMES = ['8:00-10:00','10:15-12:15','12:30-14:30','14:45-16:45','17:00-19:00','19:15-21:15'];
+var cur = null;
+var sel = {};
+var concs = {};
+var slotMap = {};
+var curTab = 'courses';
+var curSem = 'Y1-Fall';
+
+function goBack() {
+  document.getElementById('pick').style.display = '';
+  document.getElementById('plan').style.display = 'none';
+  document.getElementById('bb').style.display = 'none';
+  
+function showTip(e,text) {
+  var t=document.getElementById('tip');
+  var parts=text.split(' ||| ');
+  t.innerHTML='<div class="tn">'+parts[0]+'</div>'+(parts[1]?'<div class="tp">'+parts[1]+'</div>':'');
+  t.style.display='block';
+  var x=e.clientX+10,y=e.clientY-40;
+  if(x+330>window.innerWidth)x=window.innerWidth-340;
+  if(y<10)y=e.clientY+20;
+  t.style.left=x+'px';t.style.top=y+'px';
+}
+function hideTip(){document.getElementById('tip').style.display='none';}
+
+showPick();
+}
+
+function showTab(t) {
+  curTab = t;
+  var btns = document.getElementById('maintabs').children;
+  for (var i=0;i<btns.length;i++) {
+    var b = btns[i];
+    b.className = 'tab' + (b.getAttribute('data-tab')===t ? ' on' : '');
+  }
+  document.getElementById('tv_courses').style.display = t==='courses'?'':'none';
+  document.getElementById('tv_calendar').style.display = t==='calendar'?'':'none';
+  document.getElementById('tv_fc').style.display = t==='fc'?'':'none';
+  if (t==='calendar') renderCal();
+  if (t==='fc') renderFC();
+  if (t==='courses') render();
+}
+
+function showPick() {
+  var h = '<h2 style="font-family:Instrument Serif,Georgia,serif;font-size:1.4rem;font-weight:400;margin-bottom:.4rem">Select your program</h2>';
+  h += '<p style="font-size:.85rem;color:#555568;margin-bottom:1rem">Choose your PSIA Master to plan your courses semester by semester.</p>';
+  h += '<div class="progs">';
+  for (var i=0;i<DATA.programs.length;i++) {
+    var p = DATA.programs[i];
+    var nc = 0; for (var j=0;j<p.blocks.length;j++) nc += p.blocks[j].courses.length;
+    h += '<div class="pc" style="border-top:4px solid '+p.color+'" onclick="pick('+i+')">';
+    h += '<h3>'+p.name+'</h3>';
+    h += '<div class="m"><span class="sn">'+p.shortName+'</span>'+p.blocks.length+' blocks &middot; '+nc+' courses</div></div>';
+  }
+  h += '</div>';
+  document.getElementById('pick').innerHTML = h;
+}
+
+function pick(idx) {
+  cur = DATA.programs[idx];
+  if (!sel[cur.id]) sel[cur.id] = {};
+  document.getElementById('pick').style.display = 'none';
+  document.getElementById('plan').style.display = '';
+  document.getElementById('bb').style.display = '';
+  // Build main tabs
+  document.getElementById('maintabs').innerHTML =
+    '<button class="tab on" data-tab="courses" onclick="showTab(this.getAttribute(\'data-tab\'))">Courses</button>'+
+    '<button class="tab" data-tab="calendar" onclick="showTab(this.getAttribute(\'data-tab\'))">Schedule</button>'+
+    '<button class="tab" data-tab="fc" onclick="showTab(this.getAttribute(\'data-tab\'))">Formation Commune</button>';
+  curSem = 'Y1-Fall';
+  showTab('courses');
+  progress();
+  showConc();
+}
+
+function getSemesters() {
+  var sems = [], seen = {};
+  for (var i=0;i<cur.blocks.length;i++) {
+    var b = cur.blocks[i];
+    var k = 'Y'+b.year+'-'+b.semester;
+    if (!seen[k] && !b.isQuant) { seen[k]=1; sems.push({key:k,label:'Year '+b.year+' '+b.semester,year:b.year,sem:b.semester}); }
+  }
+  // Add quant at end
+  sems.push({key:'quant',label:'Quant Skills',year:0,sem:'QS'});
+  sems.push({key:'conc',label:'Concentrations',year:0,sem:'CONC'});
+  return sems;
+}
+
+function render() {
+  var p = cur;
+  var sems = getSemesters();
+  // Semester tabs
+  var h = '<div class="sem-tabs">';
+  for (var i=0;i<sems.length;i++) {
+    h += '<button class="stab'+(sems[i].key===curSem?' on':'')+'" onclick="curSem=\''+sems[i].key+'\';render();showConc();progress();">'+sems[i].label+'</button>';
+  }
+  h += '</div>';
+  // Filter blocks for current semester
+  var blocks = [];
+  for (var i=0;i<p.blocks.length;i++) {
+    var b = p.blocks[i];
+    if (curSem==='quant' && b.isQuant) blocks.push(b);
+    else if (!b.isQuant && ('Y'+b.year+'-'+b.semester)===curSem) blocks.push(b);
+  }
+  if (blocks.length) {
+    h += '<div class="sg">';
+    for (var bi=0;bi<blocks.length;bi++) {
+      var b = blocks[bi];
+      var rt = b.rule==='mandatory'?'Mandatory':'Select 1';
+      h += '<div class="bl"><div class="bh">';
+      h += '<div class="bn" style="background:'+(b.isQuant?'#8e44ad':p.color)+'">'+b.num+'</div>';
+      h += '<div class="bt">'+b.name+'</div><div class="br">'+rt+'</div></div>';
+      for (var ci=0;ci<b.courses.length;ci++) {
+        var c = b.courses[ci], s = sel[p.id] && sel[p.id][b.id]===ci;
+        var ckey = b.id+'_'+ci;
+        h += '<div class="cr'+(s?' sl':'')+'" onclick="toggle(\''+b.id+'\','+ci+')">';
+        h += '<div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div>';
+        h += '<div style="flex:1;min-width:0"><div>'+c.name;
+        if (c.language==='fr') h += ' <span class="tfr">FR</span>';
+        if (c.lecture) h += ' <span class="tlec">Lecture</span>';
+        if (b.isQuant) h += ' <span class="tqs">Quant</span>';
+        h += '</div><div class="cp">'+c.professor+'</div>';
+        if (s) {
+          h += '<div class="slot-sel"><select onchange="setSlot(\''+ckey+'\',this.value);event.stopPropagation()" onclick="event.stopPropagation()">';
+          h += '<option value="">Assign timeslot...</option>';
+          for (var ti=0;ti<SLOTS.length;ti++) h += '<option value="'+ti+'"'+(slotMap[ckey]==ti?' selected':'')+'>'+SLOTS[ti]+'</option>';
+          h += '</select></div>';
+        }
+        h += '</div></div>';
+      }
+      h += '</div>';
+    }
+    h += '</div>';
+  } else if (curSem==='conc') {
+    // Render concentration picker and courses
+    var cc=DATA.concentrationCourses||{};
+    var allConc=(DATA.concentrations.regional||[]).concat(DATA.concentrations.thematic||[]);
+    h += '<p style="font-size:.85rem;color:#555568;margin-bottom:.8rem">Select 1-2 concentrations. You must complete 3 courses from each. Courses can be assigned timeslots for your schedule.</p>';
+    h += '<div style="margin-bottom:1rem">';
+    for(var ci=0;ci<allConc.length;ci++){
+      var cn=allConc[ci];
+      h+='<span class="ct'+(concs[cn]?' on':'')+'" onclick="tConc(\''+cn.replace(/'/g,"\\'")+'\')">'+cn+'</span>';
+    }
+    h += '</div>';
+    for(var ck in concs){
+      if(!concs[ck]||!cc[ck])continue;
+      h+='<div class="bl" style="margin-bottom:1rem"><div class="bh"><div class="bn" style="background:#7f8c8d">C</div><div class="bt">'+ck+'</div><div class="br">Complete 3 courses</div></div>';
+      var sems2=['fall','spring'];
+      for(var si2=0;si2<sems2.length;si2++){
+        var courses=cc[ck][sems2[si2]];
+        if(!courses||!courses.length)continue;
+        h+='<div style="padding:.3rem 1rem;font-size:.7rem;color:#8888a0;text-transform:uppercase;font-weight:600;background:#f8f6f2">'+sems2[si2]+'</div>';
+        for(var cci=0;cci<courses.length;cci++){
+          var c=courses[cci];
+          var ckey='conc_'+ck.replace(/\s/g,'_')+'_'+sems2[si2]+'_'+cci;
+          var isSel=sel[cur.id]&&sel[cur.id][ckey]===0;
+          h+='<div class="cr'+(isSel?' sl':'')+'" onclick="toggleConc(\''+ckey.replace(/'/g,"\\'")+'\')">';
+          h+='<div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div>';
+          h+='<div style="flex:1;min-width:0"><div>'+c.name+'</div><div class="cp">'+c.professor+'</div>';
+          if(isSel){
+            h+='<div class="slot-sel"><select onchange="setSlot(\''+ckey+'\',this.value);event.stopPropagation()" onclick="event.stopPropagation()">';
+            h+='<option value="">Assign timeslot...</option>';
+            for(var ti=0;ti<SLOTS.length;ti++) h+='<option value="'+ti+'"'+(slotMap[ckey]==ti?' selected':'')+'>'+SLOTS[ti]+'</option>';
+            h+='</select></div>';
+          }
+          h+='</div></div>';
+        }
+      }
+      h+='</div>';
+    }
+    if(!Object.keys(concs).some(function(k){return concs[k];})){
+      h+='<p style="color:#8888a0;text-align:center;padding:1rem">Select a concentration above to see available courses.</p>';
+    }
+  } else {
+    h += '<p style="color:#8888a0;padding:2rem;text-align:center">No blocks in this semester.</p>';
+  }
+  document.getElementById('tv_courses').innerHTML = h;
+}
+
+function toggle(bid, ci) {
+  var p = cur;
+  if (!sel[p.id]) sel[p.id] = {};
+  var ckey = bid+'_'+ci;
+  if (sel[p.id][bid]===ci) { delete sel[p.id][bid]; delete slotMap[ckey]; }
+  else {
+    var block = null;
+    for (var i=0;i<p.blocks.length;i++) if (p.blocks[i].id===bid){block=p.blocks[i];break;}
+    if (block && block.rule.indexOf('pick1from')===0) {
+      for (var i=0;i<p.blocks.length;i++) {
+        if (p.blocks[i].rule===block.rule && p.blocks[i].id!==bid) {
+          delete slotMap[p.blocks[i].id+'_'+sel[p.id][p.blocks[i].id]];
+          delete sel[p.id][p.blocks[i].id];
+        }
+      }
+    }
+    sel[p.id][bid] = ci;
+  }
+  render(); progress();
+}
+
+function setSlot(ckey, val) { if(val==='')delete slotMap[ckey];else slotMap[ckey]=parseInt(val); }
+
+function toggleConc(ckey) {
+  var p=cur;
+  if(!sel[p.id])sel[p.id]={};
+  if(sel[p.id][ckey]===0){delete sel[p.id][ckey];delete slotMap[ckey];}
+  else{sel[p.id][ckey]=0;}
+  render();progress();
+}
+
+function getSelected() {
+  var p=cur,out=[];
+  if (!sel[p.id]) return out;
+  for (var bid in sel[p.id]) {
+    if (!sel[p.id].hasOwnProperty(bid)) continue;
+    var ci=sel[p.id][bid];
+    for (var i=0;i<p.blocks.length;i++) {
+      if (p.blocks[i].id===bid) {
+        var c=p.blocks[i].courses[ci];
+        out.push({name:c.name,prof:c.professor,block:p.blocks[i].name,color:p.blocks[i].isQuant?'#8e44ad':p.color,key:bid+'_'+ci,slot:slotMap[bid+'_'+ci]});
+        break;
+      }
+    }
+  }
+  var fc=DATA.formationCommune||[];
+  for(var i=0;i<fc.length;i++){
+    var fkey='fc_'+i;
+    if(sel[p.id]&&sel[p.id][fkey]===0){
+      var slot=slotMap[fkey];
+      if(slot===undefined&&fc[i].timeslot){
+        for(var si=0;si<SLOTS.length;si++){if(SLOTS[si]===fc[i].timeslot){slot=si;break;}}
+      }
+      if(slot!==undefined) out.push({name:fc[i].name,prof:fc[i].professor,block:'Formation Commune',color:'#7f8c8d',key:fkey,slot:slot});
+    }
+  }
+  var lc=DATA.languageCourses||[];
+  for(var li=0;li<lc.length;li++){
+    var lkey='lang_'+li;
+    if(sel[p.id]&&sel[p.id][lkey]===0&&slotMap[lkey]!==undefined){
+      out.push({name:lc[li].name,prof:'Language Course',block:'Languages',color:'#95a5a6',key:lkey,slot:slotMap[lkey]});
+    }
+  }
+  // Add concentration courses
+  var cc=DATA.concentrationCourses||{};
+  for(var ck in concs){
+    if(!concs[ck]||!cc[ck])continue;
+    var sems2=['fall','spring'];
+    for(var si2=0;si2<sems2.length;si2++){
+      var courses=cc[ck][sems2[si2]];
+      if(!courses)continue;
+      for(var cci=0;cci<courses.length;cci++){
+        var ckey='conc_'+ck.replace(/\s/g,'_')+'_'+sems2[si2]+'_'+cci;
+        if(sel[p.id]&&sel[p.id][ckey]===0&&slotMap[ckey]!==undefined){
+          out.push({name:courses[cci].name,prof:courses[cci].professor,block:ck,color:'#7f8c8d',key:ckey,slot:slotMap[ckey]});
+        }
+      }
+    }
+  }
+  return out;
+}
+
+function renderCal() {
+  var courses = getSelected();
+  var grid = {};
+  for (var i=0;i<courses.length;i++) {
+    var c=courses[i];
+    if (c.slot!==undefined&&c.slot!==null) {
+      if(!grid[c.slot])grid[c.slot]=[];
+      grid[c.slot].push(c);
+    }
+  }
+  var h = '<h2 style="font-family:Instrument Serif,Georgia,serif;font-size:1.2rem;font-weight:400;margin-bottom:.6rem">Weekly Schedule</h2>';
+  h += '<p style="font-size:.78rem;color:#8888a0;margin-bottom:.8rem">Assign timeslots in the Courses tab. Conflicts shown in red.</p>';
+  h += '<div class="cal"><div class="cal-h"></div>';
+  for (var d=0;d<DAYS.length;d++) h += '<div class="cal-h">'+DAYS[d]+'</div>';
+  for (var t=0;t<TIMES.length;t++) {
+    h += '<div class="cal-t">'+TIMES[t].split('-')[0]+'</div>';
+    for (var d=0;d<DAYS.length;d++) {
+      var si=d*TIMES.length+t, items=grid[si]||[];
+      h += '<div class="cal-c'+(items.length>1?' conflict':'')+'">';
+      for (var ci=0;ci<items.length;ci++) {
+        h += '<div class="cv" style="background:'+items[ci].color+';cursor:pointer" onmouseenter="showTip(event,\''+items[ci].name.replace(/'/g,"\\'")+' ||| '+items[ci].prof.replace(/'/g,"\\'")+'\')" onmouseleave="hideTip()" onclick="showTip(event,\''+items[ci].name.replace(/'/g,"\\'")+' ||| '+items[ci].prof.replace(/'/g,"\\'")+'\')">';
+        h += '<span class="cvn">'+items[ci].name+'</span><span class="cvp">'+items[ci].prof.split(',')[0]+'</span></div>';
+      }
+      h += '</div>';
+    }
+  }
+  h += '</div>';
+  var un = courses.filter(function(c){return c.slot===undefined||c.slot===null;});
+  if (un.length) {
+    h += '<div style="margin-top:.8rem;padding:.6rem .8rem;background:#fff3cd;border-radius:8px;font-size:.78rem">';
+    h += '<strong>'+un.length+' unscheduled:</strong> '+un.map(function(c){return c.name;}).join(', ')+'</div>';
+  }
+  document.getElementById('tv_calendar').innerHTML = h;
+}
+
+function renderFC() {
+  var fc = DATA.formationCommune||[];
+  var lc = DATA.languageCourses||[];
+  var h = '<h2 style="font-family:Instrument Serif,Georgia,serif;font-size:1.2rem;font-weight:400;margin-bottom:.4rem">Formation Commune & Languages</h2>';
+  h += '<p style="font-size:.78rem;color:#8888a0;margin-bottom:.8rem">All Master students must complete 2 common core courses. Graded pass/fail. Timeslots shown from official schedules.</p>';
+  
+  // Sub-tabs for Fall / Spring / Languages
+  if (!window.fcTab) window.fcTab = 'fall';
+  h += '<div class="sem-tabs" style="margin-bottom:.8rem">';
+  h += '<button class="stab'+(window.fcTab==='fall'?' on':'')+'" onclick="window.fcTab=\'fall\';renderFC();">Fall</button>';
+  h += '<button class="stab'+(window.fcTab==='spring'?' on':'')+'" onclick="window.fcTab=\'spring\';renderFC();">Spring</button>';
+  h += '<button class="stab'+(window.fcTab==='lang'?' on':'')+'" onclick="window.fcTab=\'lang\';renderFC();">Languages</button>';
+  h += '</div>';
+  
+  if (window.fcTab === 'lang') {
+    h += '<p style="font-size:.78rem;color:#8888a0;margin-bottom:.6rem">12 languages available on the Paris campus. Graded pass/fail as of 2025/26. Select your language and level, then assign a timeslot.</p>';
+    for (var li=0;li<lc.length;li++) {
+      var lang = lc[li];
+      var lkey = 'lang_'+li;
+      var isSel = sel[cur.id] && sel[cur.id][lkey]===0;
+      h += '<div class="fc-item" style="flex-wrap:wrap">';
+      h += '<div style="flex:1;min-width:200px"><h4>'+lang.name+'</h4>';
+      h += '<div class="cp">Levels: '+lang.levels.join(', ')+'</div></div>';
+      h += '<div style="display:flex;gap:.4rem;align-items:center">';
+      h += '<select style="font-size:.7rem;padding:.15rem .25rem;border-radius:4px;border:1px solid #ddd8d0" onchange="event.stopPropagation()">';
+      h += '<option>Select level...</option>';
+      for (var lvi=0;lvi<lang.levels.length;lvi++) h += '<option>'+lang.levels[lvi]+'</option>';
+      h += '</select>';
+      h += '<div class="ck" style="cursor:pointer;'+(isSel?'background:#27ae60;border-color:#27ae60;color:#fff':'')+'" onclick="toggleLang('+li+')">';
+      h += '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" style="'+(isSel?'opacity:1':'opacity:0')+'"><polyline points="20 6 9 17 4 12"/></svg></div>';
+      if (isSel) {
+        h += '<select style="font-size:.7rem;padding:.15rem .25rem;border-radius:4px;border:1px solid #ddd8d0;width:120px" onchange="setSlot(\''+lkey+'\',this.value)" onclick="event.stopPropagation()">';
+        h += '<option value="">Timeslot...</option>';
+        for (var ti=0;ti<SLOTS.length;ti++) h += '<option value="'+ti+'"'+(slotMap[lkey]==ti?' selected':'')+'>'+SLOTS[ti]+'</option>';
+        h += '</select>';
+      }
+      h += '</div></div>';
+    }
+  } else {
+    var sem = window.fcTab === 'fall' ? 'Fall' : 'Spring';
+    var filtered = fc.filter(function(c){return c.semester===sem;});
+    for (var i=0;i<filtered.length;i++) {
+      var c = filtered[i];
+      // Find original index for keying
+      var origIdx = fc.indexOf(c);
+      var fkey = 'fc_'+origIdx;
+      var isSel = sel[cur.id] && sel[cur.id][fkey]===0;
+      var typeLabel = c.type === 'Approfondissement' ? '<span style="font-size:.6rem;background:#f0e6ff;padding:.05rem .2rem;border-radius:3px;color:#8e44ad;font-weight:600;margin-left:.3rem">Advanced</span>' : '<span style="font-size:.6rem;background:#e8f4fd;padding:.05rem .2rem;border-radius:3px;color:#2980b9;font-weight:600;margin-left:.3rem">Intro</span>';
+      var frLabel = c.language === 'fr' ? ' <span class="tfr">FR</span>' : '';
+      h += '<div class="cr'+(isSel?' sl':'')+'" onclick="toggleFC('+origIdx+')" style="padding:.5rem 1rem">';
+      h += '<div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div>';
+      h += '<div style="flex:1;min-width:0"><div>'+c.name+frLabel+typeLabel+'</div>';
+      h += '<div class="cp">'+c.professor+(c.timeslot?' &middot; '+c.timeslot:'')+'</div>';
+      if (isSel && !c.timeslot) {
+        h += '<div class="slot-sel"><select onchange="setSlot(\''+fkey+'\',this.value);event.stopPropagation()" onclick="event.stopPropagation()">';
+        h += '<option value="">Assign timeslot...</option>';
+        for (var ti=0;ti<SLOTS.length;ti++) h += '<option value="'+ti+'"'+(slotMap[fkey]==ti?' selected':'')+'>'+SLOTS[ti]+'</option>';
+        h += '</select></div>';
+      }
+      h += '</div></div>';
+    }
+  }
+  document.getElementById('tv_fc').innerHTML = h;
+}
+
+function toggleFC(idx) {
+  var p = cur, fkey = 'fc_'+idx;
+  if (!sel[p.id]) sel[p.id] = {};
+  if (sel[p.id][fkey]===0) { delete sel[p.id][fkey]; delete slotMap[fkey]; }
+  else {
+    sel[p.id][fkey] = 0;
+    // Auto-assign timeslot if known
+    var c = DATA.formationCommune[idx];
+    if (c && c.timeslot) {
+      var ts = c.timeslot;
+      for (var si=0;si<SLOTS.length;si++) {
+        if (SLOTS[si]===ts) { slotMap[fkey]=si; break; }
+      }
+    }
+  }
+  renderFC(); progress();
+}
+
+function toggleLang(idx) {
+  var p = cur, lkey = 'lang_'+idx;
+  if (!sel[p.id]) sel[p.id] = {};
+  if (sel[p.id][lkey]===0) { delete sel[p.id][lkey]; delete slotMap[lkey]; }
+  else { sel[p.id][lkey] = 0; }
+  renderFC(); progress();
+}
+
+function countReq(p) {
+  var seen={},c=0;
+  for (var i=0;i<p.blocks.length;i++){var r=p.blocks[i].rule;if(p.blocks[i].isQuant)continue;if(r==='mandatory'||r==='pick1')c++;else if(!seen[r]){seen[r]=1;c++;}}
+  return c;
+}
+
+function progress() {
+  var p=cur,s=sel[p.id]||{},n=0,nq=0,nconc=0;
+  for(var k in s){if(!s.hasOwnProperty(k))continue;if(k.indexOf('conc_')===0){nconc++;continue;}var isQ=false;for(var i=0;i<p.blocks.length;i++)if(p.blocks[i].id===k&&p.blocks[i].isQuant)isQ=true;if(isQ)nq++;else n++;}
+  var t=countReq(p),nc=0;for(var k in concs)if(concs[k])nc++;
+  document.getElementById('pn').textContent=p.shortName+' Progress';
+  document.getElementById('pi').innerHTML=
+    '<div class="pi"><span class="lb">Core courses</span><span class="vl '+(n>=t?'ok':n>0?'pt':'')+'">'+n+'/'+t+'</span></div>'+
+    '<div class="pi"><span class="lb">Quant Skills</span><span class="vl '+(nq>=1?'ok':'')+'">'+nq+'/1</span></div>'+
+    '<div class="pi"><span class="lb">Concentrations</span><span class="vl '+(nc>=1?'ok':'')+'">'+nc+'/1-2</span></div>'+
+    '<div class="pi"><span class="lb">Conc. courses</span><span class="vl '+(nconc>=3?'ok':nconc>0?'pt':'')+'">'+nconc+'/'+(nc*3||3)+'</span></div>'+
+    '<div class="pi"><span class="lb">Grand Oral</span><span class="vl">&#8212;</span></div>'+
+    '<div class="pi"><span class="lb">Hors les murs</span><span class="vl">&#8212;</span></div>';
+}
+
+function showConc() {
+  var all=(DATA.concentrations.regional||[]).concat(DATA.concentrations.thematic||[]);
+  var h='';
+  for(var i=0;i<all.length;i++){
+    var c=all[i];
+    h+='<span class="ct'+(concs[c]?' on':'')+'" onclick="tConc(\''+c.replace(/'/g,"\\'")+'\');render();">'+c+'</span>';
+  }
+  var nc=0;for(var k in concs)if(concs[k])nc++;
+  if(nc>0) h+='<div style="font-size:.72rem;color:#555;margin-top:.4rem">'+nc+' selected &middot; See courses in Concentrations tab</div>';
+  document.getElementById('cta').innerHTML=h;
+}
+
+function tConc(name) {
+  if(concs[name])delete concs[name];else{var nc=0;for(var k in concs)if(concs[k])nc++;if(nc<2)concs[name]=true;}
+  showConc();progress();render();
+}
+
+
+function showTip(e,text) {
+  var t=document.getElementById('tip');
+  var parts=text.split(' ||| ');
+  t.innerHTML='<div class="tn">'+parts[0]+'</div>'+(parts[1]?'<div class="tp">'+parts[1]+'</div>':'');
+  t.style.display='block';
+  var x=e.clientX+10,y=e.clientY-40;
+  if(x+330>window.innerWidth)x=window.innerWidth-340;
+  if(y<10)y=e.clientY+20;
+  t.style.left=x+'px';t.style.top=y+'px';
+}
+function hideTip(){document.getElementById('tip').style.display='none';}
+
+showPick();
+
+</script>
+<div class="tooltip" id="tip"></div>
+</body></html>

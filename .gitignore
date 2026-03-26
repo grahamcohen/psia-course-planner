@@ -1,0 +1,9 @@
+courses_2024_25.json
+index_2024_25.html
+data.js
+slots.js
+generate.py
+generate_full.py
+test.html
+*.pyc
+__pycache__
